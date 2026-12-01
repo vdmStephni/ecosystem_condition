@@ -35,6 +35,8 @@ website:
         menu:
           - text: Thicket
             href: content/thicket/index.qmd
+          - text: Savanna
+            href: content/savanna/index.qmd
           - text: Grassland
             href: content/grassland/index.qmd
           - text: Nama Karoo

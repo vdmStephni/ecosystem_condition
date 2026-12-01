@@ -1,19 +1,262 @@
 ---
-title: "Savanna"
-# Remember to rename the default .bib file and change the name here
+title: "Savanna Biome"
 bibliography: references.bib
 ---
 
 ::: callout-note
-The ecosystem condition assessments for this biome are still in progress.
+The ecosystem condition assessment for the Savanna Biome is **in planning**. This page sets out how we intend to apply our six-step [workflow](../workflow/index.qmd)[@vandermerwe2026workflow] to savannas, and introduces a first case study in Tzaneen Sour Bushveld. We welcome input from savanna ecologists, land managers and citizen scientists.
 :::
 
-## Ecological Context
+## Savanna in a nutshell
 
-## Vegetation units
+A savanna is a landscape where **trees and grasses live together**: a continuous grass layer with scattered trees or shrubs, or patches of woodland. Which of the two dominates at a given place depends on four main drivers:
 
-## Key pressures
+-   **Rainfall** sets how much woody cover is possible: drier savannas are naturally more open. Below roughly 650 mm per year, rainfall caps tree cover; above it, fire and herbivores are needed to stop trees from closing the canopy[@sankaran2005].
+-   **Fire** burns the grass layer, mostly in the dry season, and keeps young trees in check. Healthy, tall grass is the fuel.
+-   **Herbivores**, from grazers such as wildebeest and zebra to browsers such as kudu, giraffe and elephants, shape both the grass and woody layers.
+-   **Soil nutrients**: fertile clay soils support palatable "sweet veld" that is grazed year round, while nutrient-poor sandy soils support "sour veld" whose grasses lose their nutritional value in winter and burn more often.
 
-## Remote sensing approaches
+Savanna is the largest biome in South Africa, covering about a third of the area mapped in the National Vegetation Map (about 406,000 km² across 94 vegetation types in South Africa, Lesotho and Eswatini). Because savannas are naturally shaped by fire and herbivory, **a burnt or heavily grazed patch is not necessarily degraded**. This makes them one of the most challenging biomes in which to map ecosystem condition from space.
+
+![Figure 1. The continuum of ecosystem condition in Savanna, from converted land (left) to the intact natural reference state (right), as seen in the field (top row) and from above (bottom row). Severe degradation in savanna often combines loss of the grass layer, trampled and eroding soils around water points, and thickening of thorny shrubs (bush encroachment). In intact savanna, burnt and unburnt patches form a natural mosaic. Original illustration based on the [Thicket version](../workflow/index.qmd) of this figure.](imgs/savanna_condition_continuum.jpg){.column-page}
+
+## Savanna bioregions
+
+The National Vegetation Map divides the Savanna Biome into **six bioregions**, groups of ecosystem types that share climate, geology and ecology (Fig. 2). Bioregions are a natural first layer of assessment units for the workflow (Step 1): pressures, reference states and even the meaning of "degraded" differ between a frost-free, tall-grass Lowveld savanna and a frosty, sweet-grass Kalahari thornveld. Within each bioregion, ecosystem types can be grouped further where their structure and degradation pathways are similar.
+
+![Figure 2. The six bioregions of the Savanna Biome (National Vegetation Map 2024, beta version), with the Tzaneen Sour Bushveld case study shown in black. Map extent includes Lesotho and Eswatini.](imgs/savanna_bioregions_map.png)
+
+::: {.column-page}
+| Bioregion | Area (km²) | Ecosystem types | Rainfall (mm/yr) | Character | Main pressures | Global Ecosystem Typology (provisional) |
+|------------|-----:|-----:|------------|---------------|---------------|------------|
+| Central Bushveld | 120,500 | 29 | ~420–715 | Mixed: thornveld on fertile clays, broad-leaved bushveld on sands and mountains | Cultivation, mining, urban sprawl, dense settlement, bush encroachment | T4.1 and T4.2 |
+| Eastern Kalahari Bushveld | 121,800 | 18 | ~220–470 | Arid thornveld on deep red sands and dolomite; frosty winters | Black-thorn encroachment, overgrazing, *Prosopis*, mining | Mostly T4.1 |
+| Kalahari Duneveld | 43,000 | 4 | ~180–260 | Sparse dune savanna and shrubland | Overgrazing around water points, black-thorn encroachment, *Prosopis* along drainage lines | Arid, transitional to semi-desert |
+| Lowveld | 66,700 | 27 | ~490–960 | Hot, frost-free; mostly moist, nutrient-poor; fire-prone | Settlement, fuelwood harvesting, crops and plantations, invasive plants, altered fire, elephants | Mostly T4.2 |
+| Mopane | 25,700 | 8 | ~310–565 | Hottest and driest in the north-east; mopane-dominated | Settlement and cultivation outside Kruger, mining, elephants, drought | Mostly T4.1 |
+| Sub-Escarpment Savanna | 28,500 | 8 | ~680–935 | Hot river valleys and hinterland in KwaZulu-Natal and Eastern Cape | Long-term overgrazing and erosion, sugar cane, timber, urban sprawl, invasive plants | T4.2 |
+
+: Table 1. Summary of the six Savanna bioregions. Areas and numbers of ecosystem types are from the National Vegetation Map 2024 (beta); rainfall ranges are the ranges of ecosystem-type means[@rutherford2006]. The cross-walk to Global Ecosystem Typology functional groups[@keith2020get] (T4.1 Trophic savannas: drier, fertile, grazer-maintained; T4.2 Pyric tussock savannas: wetter, fire-maintained) is our provisional interpretation and will be aligned with SANBI's national cross-walk. {tbl-colwidths="[15,9,9,11,20,22,14]"}
+:::
+
+### Central Bushveld
+
+::: {.grid}
+::: {.g-col-12 .g-col-md-7}
+**Where:** the bushveld of northern Gauteng (Tshwane, Magaliesberg), North West (Rustenburg, Madikwe, Pilanesberg), Limpopo (Bela-Bela, Mokopane, Polokwane, Lephalale, the Waterberg) and north-western Mpumalanga. Protected areas include Pilanesberg, Madikwe, Marakele and Nylsvley.
+
+**What it looks like:** much of this bioregion lies on the Bushveld Igneous Complex. Black clay ("turf") soils on norite and gabbro carry thornveld of umbrella thorn (*Vachellia tortilis*), scented thorn (*V. nilotica*) and black thorn (*Senegalia mellifera*). Leached sands on granite and Waterberg sandstone carry broad-leaved bushveld with wild seringa (*Burkea africana*), silver cluster-leaf (*Terminalia sericea*) and red bushwillow (*Combretum apiculatum*). Rainfall is about 420–715 mm, and frost is common on the southern, high-lying edge.
+
+**Key pressures:** cultivation (some thornveld types were already about half transformed in 2006, e.g. Springbokvlakte and Marikana Thornveld), platinum and chrome mining and the towns around it, Tshwane's urban growth, dense rural settlement with erosion, bush encroachment and invasive cacti and *Lantana*[@rutherford2006].
+:::
+
+::: {.g-col-12 .g-col-md-5}
+![Waterberg Mountain Bushveld in Marakele National Park. Photo: Bernard Dupont, [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Marakele_National_Park_valley.jpg).](imgs/br_central_bushveld_marakele.jpg)
+:::
+:::
+
+### Mopane
+
+::: {.grid}
+::: {.g-col-12 .g-col-md-7}
+**Where:** the hottest, northernmost savanna: the Limpopo Valley around Musina and Mapungubwe National Park, northern Kruger National Park (Letaba, Mopani, Shingwedzi), and west to Giyani and Phalaborwa.
+
+**What it looks like:** mopane (*Colophospermum mopane*) dominates, as tall "cathedral" woodland on deep soils or as knee-high multi-stemmed shrubveld on basalt. Typical companions are red bushwillow, knob thorn (*Senegalia nigrescens*), marula (*Sclerocarya birrea*), leadwood (*Combretum imberbe*) and the iconic baobab (*Adansonia digitata*). Rainfall is only about 310–565 mm and varies greatly between years; frost is virtually absent.
+
+**Key pressures:** much of the bioregion lies inside Kruger, where elephants and artificial water points shape the vegetation. Outside it, dense rural settlement, cultivation and mining (around Phalaborwa) are the main pressures, and drought causes mopane dieback[@rutherford2006].
+:::
+
+::: {.g-col-12 .g-col-md-5}
+![Mopane woodland in autumn colours, Kruger National Park (Phalaborwa-Timbavati Mopaneveld). Photo: andrewdeacon via iNaturalist, [CC0](https://creativecommons.org/publicdomain/zero/1.0/), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Mopane_imported_from_iNaturalist_photo_15354868_on_28_February_2024.jpg).](imgs/br_mopane_woodland.jpg)
+:::
+:::
+
+### Lowveld
+
+::: {.grid}
+::: {.g-col-12 .g-col-md-7}
+**Where:** the low plains east of the escarpment, from Tzaneen and Gravelotte through Bushbuckridge, Mbombela and southern and central Kruger to the Lebombo Mountains, Eswatini and Zululand–Maputaland (Hluhluwe-iMfolozi, Mkhuze, Ndumo, Tembe).
+
+**What it looks like:** hot, humid summers and frost-free winters, with rainfall of about 490–960 mm that increases towards the escarpment. On granite, sandy crests carry silver cluster-leaf and bushwillows (*Combretum* spp.), while clayey bottomlands carry knob thorn and sickle bush (*Dichrostachys cinerea*). Fertile basalt plains support open marula–knob thorn savanna over dense red grass (*Themeda triandra*). "Sour bushveld" types, including Tzaneen Sour Bushveld, lie near the escarpment.
+
+**Key pressures:** communal settlement, grazing and fuelwood harvesting (wood is the main household energy source in some areas), crops and plantations, invasive plants such as *Chromolaena odorata* and *Lantana camara*, elephant impacts on large trees, and altered fire regimes[@rutherford2006; @wessels2011; @asner2016].
+:::
+
+::: {.g-col-12 .g-col-md-5}
+![Green summer savanna on the basalt plains near Mlondozi, Kruger National Park. Photo: Bernard Dupont, [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Green_Savannah_from_Mlondozi_%2816808939812%29.jpg).](imgs/br_lowveld_mlondozi.jpg)
+:::
+:::
+
+### Sub-Escarpment Savanna
+
+::: {.grid}
+::: {.g-col-12 .g-col-md-7}
+**Where:** hot, dry river valleys and hinterland below the escarpment in KwaZulu-Natal and the Eastern Cape: the Thukela basin (Weenen, Msinga), the valleys of the Mgeni, Mkomazi, Mzimkulu, Mzimvubu and Great Kei rivers, the Ngongoni Veld, and Bhisho Thornveld. Protected areas are few and small.
+
+**What it looks like:** valley bushveld and thornveld of umbrella thorn, scented thorn, sweet thorn (*V. karroo*) and paperbark thorn (*V. sieberiana*), with succulent *Euphorbia* and *Aloe* and patches of thicket; tall, wiry Ngongoni grass (*Aristida junciformis*) on the plateaus. Rainfall is about 680–935 mm, including a little winter rain, but valleys lie in rain shadow and north-facing slopes are drier.
+
+**Key pressures:** long-term overgrazing and erosion (Thukela Valley Bushveld was described as degraded over almost its entire area), sugar cane, timber plantations, Durban's urban sprawl, and invasive plants such as *Chromolaena*, *Lantana* and Mauritius thorn (*Caesalpinia decapetala*)[@rutherford2006].
+:::
+
+::: {.g-col-12 .g-col-md-5}
+![Valley bushveld in the Mkomazi (Umkomaas) River valley, KwaZulu-Natal. Photo: LandyZA, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Umkomaas_valley.jpg).](imgs/br_subescarpment_mkomazi.jpg)
+:::
+:::
+
+### Eastern Kalahari Bushveld
+
+::: {.grid}
+::: {.g-col-12 .g-col-md-7}
+**Where:** the Northern Cape, North West and far-western Free State around Kimberley, Kuruman, Kathu, Postmasburg, Vryburg and Mahikeng, including the Ghaap Plateau. Protected areas include Mokala National Park and Molopo Nature Reserve; formal protection is low overall.
+
+**What it looks like:** open to closed "Kalahari thornveld" of camel thorn (*Vachellia erioloba*), black thorn, shepherd's tree (*Boscia albitrunca*), camphor bush (*Tarchonanthus camphoratus*) and karee (*Searsia lancea*) on deep red Kalahari sands, dolomite and banded ironstone. The grazing is mostly sweet and nutritious. Rainfall is only about 220–470 mm and erratic, and winters are cold with frequent frost.
+
+**Key pressures:** black-thorn encroachment under heavy grazing, *Prosopis* (mesquite) invasion, cutting of camel thorn for firewood, iron, manganese and diamond mining (Kathu, Hotazel, Kimberley), and cultivation in the wetter east[@rutherford2006].
+:::
+
+::: {.g-col-12 .g-col-md-5}
+![Kalahari thornveld near Kuruman, Northern Cape. Photo: Brian Dell, public domain, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Savannah_near_Kuruman.JPG).](imgs/br_eastern_kalahari_kuruman.jpg)
+:::
+:::
+
+### Kalahari Duneveld
+
+::: {.grid}
+::: {.g-col-12 .g-col-md-7}
+**Where:** the far north-west of the Northern Cape: the South African side of the Kgalagadi Transfrontier Park, the Mier area and the dune fields north of Upington.
+
+**What it looks like:** parallel red dunes 3–8 m high with interdune "streets". Dune grass (*Stipagrostis amabilis*) grows on the crests, grey camel thorn (*Vachellia haematoxylon*) on the slopes and driedoring (*Rhigozum trichotomum*) in the streets, with camel thorn near the dry river valleys. With only about 180–260 mm of highly variable rain, this is the driest savanna and is transitional to the Nama-Karoo.
+
+**Key pressures:** mostly intact, but local overstocking destabilises dunes, trampled zones around artificial water points recover very slowly, black thorn thickens under heavy grazing, and *Prosopis* invades drainage lines. The Kalahari is probably the savanna area most vulnerable to climate change[@rutherford2006].
+:::
+
+::: {.g-col-12 .g-col-md-5}
+![A grassy red dune in the Kgalagadi Transfrontier Park. Photo: Bernard Dupont, [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Red_Dune_..._%2850988353592%29.jpg).](imgs/br_kalahari_duneveld_dune.jpg)
+:::
+:::
+
+## Key pressures in Savanna
+
+In our national synthesis of pressures (Fig. 3), Savanna scored among the highest of all biomes for conversion to **crops** (5 out of 5) and had moderate scores (3) for mining, urban development, plantations, biological resource use (e.g. fuelwood harvesting), fire regime disruption, invasive alien plants, livestock farming and woody encroachment. Unlike Albany Thicket, where one pressure (browsing) dominates, **savannas face several pressures at once**, and they differ between bioregions.
+
+![Figure 3. Key pressures per biome in South Africa, scored from 0 (not present) to 5 (most severe). The top rows can already be measured with national land cover products; those in the grey box still need dedicated data. Savanna is the second-last column. Reproduced from van der Merwe et al. (2026, *Ecological Applications*).](../workflow/imgs/eap_fig2_pressures.jpg)
+
+-   **Habitat loss** to cultivation, mining, settlements and plantations is already tracked with the South African National Land Cover[@skowno2021].
+-   **Woody (bush) encroachment**: the thickening of woody plants at the expense of grass. Woody cover has increased across South African grassy biomes and African savannas in recent decades[@skowno2017; @stevens2017; @venter2018], driven by a mix of grazing, altered fire, rising atmospheric CO~2~ and rainfall[@oconnor2014].
+-   **Overgrazing and trampling** remove perennial grasses, expose soil and cause erosion, especially around water points and in heavily stocked communal rangelands.
+-   **Altered fire regimes**: fires that are too frequent, too rare or in the wrong season shift the balance between trees and grasses[@archibald2010].
+-   **Invasive alien plants** such as *Chromolaena odorata*, *Lantana camara*, *Prosopis* species and *Opuntia* species replace native vegetation and change fire behaviour and water use.
+-   **Fuelwood and timber harvesting** near settlements removes large trees and changes woodland structure[@wessels2011].
+-   **Elephants and other megaherbivores** at high densities can reduce large trees, mostly inside protected areas[@asner2016].
+-   **Climate change** (drought, heat and rising CO~2~) interacts with all of the above.
+
+::: {.grid}
+::: {.g-col-12 .g-col-md-6}
+![Fire is natural in savanna and is also used as a management tool: a few weeks after a management burn in Central Bushveld (Madibeng, North West), new grass is sprouting and thorny scrub has been set back. Satellite metrics must not mistake this for degradation. Photo: Olga Ernst, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:After_savanna_management_fire,_controlling_thorny_scrub_and_new_growth_of_grass.jpg).](imgs/pressure_after_fire.jpg)
+:::
+
+::: {.g-col-12 .g-col-md-6}
+![Deep erosion gullies (dongas) in Ithala Game Reserve, KwaZulu-Natal. Once soil is lost, recovery takes decades, and gullies are easy to see from space. Photo: Bernard Dupont, [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Dongas_%28Soil_erosion%29_%2832403444375%29.jpg).](imgs/pressure_erosion_dongas.jpg)
+:::
+:::
+
+## A plan to map each pressure
+
+The workflow treats **each pressure–response pathway as a separate layer of evidence**[@vandermerwe2026workflow]. In savannas this matters because a single satellite metric cannot tell overgrazing, bush encroachment and a recent fire apart: they can all reduce greenness, but they mean very different things for ecosystem condition. Our plan is therefore to build one condition layer per pressure, each with its own indicator, satellite metric, reference state and validation, and only then to summarise them per ecosystem type for the Red List of Ecosystems and ecosystem accounts.
+
+![Figure 4. From pressure to condition map: two of the planned savanna layers (bush encroachment and overgrazing) compared with the published Arid Thicket case study. The same logic applies to the other pressures in the table below.](../overview/imgs/pressure_to_map.svg)
+
+::: {.column-page}
+| Pressure (national score) | What changes? (degradation pathway) | Indicator | Candidate satellite metrics and data | How we would map it | Validation and citizen science |
+|-------------|-------------|-------------|---------------|-------------|-------------|
+| **Habitat loss**: crops (5), mining (3), settlements (3), plantations (3) | Natural vegetation replaced by another land use | Remaining natural extent; rate of loss | South African National Land Cover 1990–2022 time series[@skowno2021] | Already mapped; used to mask converted land before condition mapping | Land cover accuracy assessments |
+| **Woody encroachment** (3) | Woody plants thicken; grass layer, grazing capacity and fire decline | Woody cover compared with the cover expected for that rainfall and soil; change over time | Woody cover trends from Landsat (1984 onwards)[@venter2020]; Sentinel-1 radar and Sentinel-2; canopy height from GEDI LiDAR and global canopy-height maps[@dubayah2020; @lang2023]; satellite embeddings | Deviation from reference woody cover within ecosystem type and rainfall band, plus multi-year trends | Expert labels on high-resolution imagery; historical and repeat photographs |
+| **Fire regime disruption** (3) | Fires too frequent, too rare or in the wrong season, shifting the tree–grass balance | Fire frequency, return interval, season and extent compared with the expected regime | MODIS burned area (500 m, 2000 onwards)[@giglio2018]; Sentinel-2 burned area (20 m)[@roteta2019] | Departure of each area's fire regime from a reference envelope for its ecosystem type[@archibald2010] | Fire records from reserves and fire protection associations; observers reporting burn dates |
+| **Overgrazing and trampling** (3) | Perennial grasses lost; bare ground and erosion increase; piospheres around water | Grass cover, bare ground, plant growth per unit of rainfall | Residual-trend (RESTREND) analysis of vegetation indices against rainfall[@wessels2007; @wessels2012]; bare-ground fractions; dry-season imagery | Climate-adjusted productivity trends and bare-ground departures, checked at fence lines and piospheres | Field transects; expert labels at fence-line contrasts; geolocated landscape photographs[@bell2022] |
+| **Invasive alien plants** (3) | Native plants replaced; fire and water use change | Cover and density of key invaders | Sentinel-2 multi-date (seasonal) classification; satellite embeddings; national invasive plant survey as a baseline[@kotze2025] | Species-specific (or group-specific) invasion maps | iNaturalist research-grade records and photos of invaders |
+| **Fuelwood harvesting** (3) and **elephant impacts** | Loss of large trees; shorter, coppicing woodland near settlements; large-tree loss in some reserves | Density of large trees; canopy-height distribution | GEDI canopy height[@dubayah2020]; very-high-resolution canopy height[@tolan2024]; radar; airborne LiDAR where available[@wessels2011; @mograbi2015; @asner2016] | Departure in canopy-height structure from reference sites, and gradients around settlements | Field plots; airborne LiDAR; repeat photographs |
+| **Climate change** (2) | Drought mortality; long-term shifts in the tree–grass balance | Long-term productivity and woody-cover trends | Rainfall and temperature records combined with the layers above | Context layer used to separate climate-driven change from local land management | Long-term monitoring sites |
+
+: Table 2. Draft plan for mapping each key pressure in Savanna. National scores are from the biome-level pressure synthesis (Fig. 3); priorities will be refined with experts for each bioregion. {tbl-colwidths="[14,18,16,22,16,14]"}
+:::
+
+**Reference states.** For each layer, natural reference sites will be selected with experts across rainfall and soil gradients, preferably in well-managed protected areas and private reserves with known fire and herbivory histories. Because savannas change from year to year, reference states will be described with multi-year time series rather than single images, so that a recent burn or a drought year is not mistaken for degradation.
+
+**Bringing the layers together.** Each layer will be reported separately for every ecosystem type (e.g. the share of the natural extent that is encroached, invaded or burning outside the expected regime) and translated into relative severity for Red List of Ecosystems Criteria C and D, with experts setting the thresholds. Keeping the layers separate preserves the cause–effect reasoning that land managers need to decide what to do.
+
+## Case study: Tzaneen Sour Bushveld
+
+::: {.callout-tip .terrestrial icon="false"}
+## Case study box: Tzaneen Sour Bushveld (SVl 8), Lowveld Bioregion
+
+::: {.grid}
+::: {.g-col-12 .g-col-md-5}
+![Figure 5. Tzaneen Sour Bushveld (dark green) in Limpopo, from the National Vegetation Map 2024 (beta). Town locations are approximate.](imgs/tzaneen_sour_bushveld_map.png)
+:::
+
+::: {.g-col-12 .g-col-md-7}
+**What is it?** A deciduous, tall, open bushveld ("parkland") with a well-developed, tall grass layer, on the footslopes and hills of the north-eastern escarpment in Limpopo. It stretches from the Soutpansberg, via Tzaneen, to the Abel Erasmus Pass, at about 600–1,000 m above sea level[@rutherford2006].
+
+| | |
+|------------------|------------------------------------------|
+| **Area** | About 3,400 km² |
+| **Climate** | Summer rain, about 550–1,000 mm per year (mean 781 mm); frost rare |
+| **Geology and soils** | Potassium-poor gneiss and granite; shallow to deep, sandy or gravelly soils |
+| **Typical trees** | Kiaat (*Pterocarpus angolensis*), marula (*Sclerocarya birrea*), *Senegalia polyacantha*, *Albizia versicolor*, mobola plum (*Parinari curatellifolia*), camel's foot (*Piliostigma thonningii*), Natal mahogany (*Trichilia emetica*); rich in figs |
+| **Typical grasses** | Tall *Cymbopogon* and *Hyparrhenia* species, *Hyperthelia dissoluta*, red grass (*Themeda triandra*) |
+| **Threat status** | **Endangered** (criterion B1(i): narrow distribution with high rates of habitat loss)[@dffe2022; @monyeki2025] |
+| **Protection** | Poorly Protected; national target 19% |
+:::
+:::
+
+**Why this ecosystem?** Only about half of its original extent remains natural (about 51% in 2022, down from about 59% in 1990), and only about 4% of its original extent lies in protected areas[@monyeki2025]. The higher slopes have been planted with gum and pine plantations, and the lower slopes with citrus, mango, avocado, macadamia and banana orchards and other crops; settlements are expanding[@rutherford2006]. Crucially, the Limpopo Conservation Plan already flagged *"high levels of degradation due to alien vegetation and proximity to rural settlements that is not captured in the land-cover"*[@desmet2013]. That is exactly the hidden degradation within natural areas that our workflow is designed to map. It is also a fire-driven, tall-grass savanna, a very different test from the evergreen, fire-free Albany Thicket.
+
+**Pressures within the remaining natural areas**
+
+-   **Invasive alien plants**: the subtropical climate favours *Chromolaena odorata*, *Lantana camara* and guava (*Psidium guajava*); bugweed (*Solanum mauritianum*), syringa (*Melia azedarach*) and Mauritius thorn (*Caesalpinia decapetala*) are also present[@rutherford2006], and invaders spread from plantations[@sanbi2021].
+-   **Altered fire**: the tall, dense grass layer carries high fuel loads. Burning in the wrong season or at the wrong frequency, or excluding fire, changes species composition and promotes bush encroachment[@sanbi2021].
+-   **Bush encroachment**: a significant increase in woody vegetation has already been observed in this group of savanna ecosystems[@sanbi2021].
+-   **Harvesting** of wood and medicinal plants near settlements; the threatened pepper-bark tree (*Warburgia salutaris*) is most at risk[@sanbi2021].
+-   **Habitat loss** to orchards, plantations and settlements continues at the edges of remnants and is tracked with the national land cover.
+
+**Applying the six-step workflow**
+
+| Step | Plan for Tzaneen Sour Bushveld |
+|-------------------|---------------------------------------------------|
+| 1\. Units and experts | Tzaneen Sour Bushveld as the assessment unit, compared with the similar Legogote Sour Bushveld; Lowveld savanna, fire and invasion ecologists, provincial conservation scientists and land managers |
+| 2\. Key pressures | Screen all pressures with experts; likely priorities are invasive alien plants, altered fire, bush encroachment and harvesting near settlements |
+| 3\. Natural reference state | Tall, open parkland with a continuous tall grass layer that burns regularly; reference sites in Lekgalameetse Nature Reserve and well-managed private land, described over several years to include burnt and unburnt states |
+| 4\. Indicators | Continuity of the grass layer; woody cover compared with the reference; cover of key invaders; fire frequency and season; density of large trees |
+| 5\. Satellite metrics | Sentinel-2 time series and satellite embeddings (invaders, woody cover); burned-area products (fire regime); GEDI and canopy-height maps (large trees) |
+| 6\. Map and validate | Expert labels on high-resolution imagery, field plots and iNaturalist records of invaders; accuracy-adjusted area estimates; a preliminary Red List assessment under Criteria C and D |
+
+::: {.grid}
+::: {.g-col-12 .g-col-md-6}
+![The Modjadji cycad (*Encephalartos transvenosus*). The species' famous stand near Ga-Modjadji, north-east of Tzaneen, forms part of this ecosystem type[@rutherford2006]. Photo: Slippery slope302, [CC0](https://creativecommons.org/publicdomain/zero/1.0/), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:The_Modjadji_cycad.jpg).](imgs/tzaneen_modjadji_cycad.jpg)
+:::
+
+::: {.g-col-12 .g-col-md-6}
+![A tea plantation in the Tzaneen area in 2003. Land use here keeps changing, from tea to orchards, plantations and settlements, which is why land cover must be tracked through time. Photo: Rob Hooft, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Tzaneen_tea_plants.jpg).](imgs/tzaneen_tea_estate.jpg)
+:::
+:::
+:::
+
+## How you can help
+
+Citizen scientists and land managers can contribute valuable data for checking our maps:
+
+-   **Photograph invasive plants** (e.g. *Chromolaena*, *Lantana*, bugweed, prickly pear, mesquite) and upload them to [iNaturalist](https://www.inaturalist.org/). Research-grade records help train and test invasion maps.
+-   **Take geolocated landscape photographs** of the veld (looking north, east, south and west from the same spot) and note the date. Repeat photos from the same point over years are especially valuable.
+-   **Record fires**: the date and approximate area of veld fires help separate natural burns from degradation in satellite data.
+-   **Share local knowledge** of reference sites, fence-line contrasts, bush clearing or restoration projects with the project team.
 
 ## Key resources
+
+-   [Ecosystem Guidelines for the Savanna Biome](http://hdl.handle.net/20.500.12143/7500)[@sanbi2021]: management guidance for each group of savanna ecosystems.
+-   [National Biodiversity Assessment 2025](https://nba.sanbi.org.za/): threat status and protection level of every ecosystem type[@monyeki2025].
+-   [National Vegetation Map](https://bgis.sanbi.org/vegmap): the map and descriptions of savanna ecosystem types[@rutherford2006].
+
+## References
+
+::: {#refs}
+:::

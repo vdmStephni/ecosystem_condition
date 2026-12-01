@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 492" width="1240" height="492" font-family="Poppins, 'Open Sans', Arial, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">From pressure to condition map</title>
+<desc id="d">Three worked examples showing how a pressure is translated, step by step, into an ecological change, an indicator, a satellite metric and finally a condition map.</desc>
+<rect width="1240" height="492" fill="#ffffff"/>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#555555"/></marker></defs>
+<rect x="170" y="14" width="192" height="44" rx="8" fill="#5e7a73"/>
+<text x="266.0" y="33" font-size="15" fill="#ffffff" text-anchor="middle" font-weight="600"><tspan x="266.0" dy="0.0">Pressure</tspan></text>
+<text x="266.0" y="50" font-size="11.5" fill="#eef2f4" text-anchor="middle" font-weight="400"><tspan x="266.0" dy="0.0">Step 2</tspan></text>
+<rect x="384" y="14" width="192" height="44" rx="8" fill="#5e7a73"/>
+<text x="480.0" y="33" font-size="15" fill="#ffffff" text-anchor="middle" font-weight="600"><tspan x="480.0" dy="0.0">What changes?</tspan></text>
+<text x="480.0" y="50" font-size="11.5" fill="#eef2f4" text-anchor="middle" font-weight="400"><tspan x="480.0" dy="0.0">Steps 2–3</tspan></text>
+<rect x="598" y="14" width="192" height="44" rx="8" fill="#7f93ad"/>
+<text x="694.0" y="33" font-size="15" fill="#ffffff" text-anchor="middle" font-weight="600"><tspan x="694.0" dy="0.0">Indicator</tspan></text>
+<text x="694.0" y="50" font-size="11.5" fill="#eef2f4" text-anchor="middle" font-weight="400"><tspan x="694.0" dy="0.0">Step 4</tspan></text>
+<rect x="812" y="14" width="192" height="44" rx="8" fill="#7f93ad"/>
+<text x="908.0" y="33" font-size="15" fill="#ffffff" text-anchor="middle" font-weight="600"><tspan x="908.0" dy="0.0">Satellite metric</tspan></text>
+<text x="908.0" y="50" font-size="11.5" fill="#eef2f4" text-anchor="middle" font-weight="400"><tspan x="908.0" dy="0.0">Step 5</tspan></text>
+<rect x="1026" y="14" width="192" height="44" rx="8" fill="#7f93ad"/>
+<text x="1122.0" y="33" font-size="15" fill="#ffffff" text-anchor="middle" font-weight="600"><tspan x="1122.0" dy="0.0">Condition map</tspan></text>
+<text x="1122.0" y="50" font-size="11.5" fill="#eef2f4" text-anchor="middle" font-weight="400"><tspan x="1122.0" dy="0.0">Step 6</tspan></text>
+<rect x="12" y="80" width="144" height="108" rx="8" fill="#2f6b2f"/>
+<text x="84.0" y="130.0" font-size="15" fill="#ffffff" text-anchor="middle" font-weight="600"><tspan x="84.0" dy="0.0">Arid Thicket</tspan></text>
+<text x="84.0" y="149.0" font-size="11.5" fill="#ffffff" text-anchor="middle" font-weight="400"><tspan x="84.0" dy="0.0">(published case study)</tspan></text>
+<rect x="170" y="80" width="192" height="108" rx="8" fill="#f4f7f4" stroke="#bdbdbd"/>
+<text x="266.0" y="130.0" font-size="13.2" fill="#191919" text-anchor="middle" font-weight="400"><tspan x="266.0" dy="0.0">Chronic browsing by</tspan><tspan x="266.0" dy="17.2">goats and sheep</tspan></text>
+<line x1="364" y1="134.0" x2="382" y2="134.0" stroke="#555555" stroke-width="2" marker-end="url(#ah)"/>
+<rect x="384" y="80" width="192" height="108" rx="8" fill="#f4f7f4" stroke="#bdbdbd"/>
+<text x="480.0" y="121.5" font-size="13.2" fill="#191919" text-anchor="middle" font-weight="400"><tspan x="480.0" dy="0.0">Spekboom and other</tspan><tspan x="480.0" dy="17.2">palatable plants eaten;</tspan><tspan x="480.0" dy="17.2">canopy opens; bare soil</tspan></text>
+<line x1="578" y1="134.0" x2="596" y2="134.0" stroke="#555555" stroke-width="2" marker-end="url(#ah)"/>
+<rect x="598" y="80" width="192" height="108" rx="8" fill="#f4f7f4" stroke="#bdbdbd"/>
+<text x="694.0" y="130.0" font-size="13.2" fill="#191919" text-anchor="middle" font-weight="400"><tspan x="694.0" dy="0.0">Canopy cover and</tspan><tspan x="694.0" dy="17.2">bare-ground exposure</tspan></text>
+<line x1="792" y1="134.0" x2="810" y2="134.0" stroke="#555555" stroke-width="2" marker-end="url(#ah)"/>
+<rect x="812" y="80" width="192" height="108" rx="8" fill="#f4f7f4" stroke="#bdbdbd"/>
+<text x="908.0" y="121.5" font-size="13.2" fill="#191919" text-anchor="middle" font-weight="400"><tspan x="908.0" dy="0.0">Distance from the intact</tspan><tspan x="908.0" dy="17.2">'fingerprint' (AlphaEarth</tspan><tspan x="908.0" dy="17.2">satellite embeddings)</tspan></text>
+<line x1="1006" y1="134.0" x2="1024" y2="134.0" stroke="#555555" stroke-width="2" marker-end="url(#ah)"/>
+<rect x="1026" y="80" width="192" height="108" rx="8" fill="#f4f7f4" stroke="#bdbdbd"/>
+<text x="1122.0" y="121.5" font-size="13.2" fill="#191919" text-anchor="middle" font-weight="400"><tspan x="1122.0" dy="0.0">Intact / moderate / severe</tspan><tspan x="1122.0" dy="17.2">classes, checked by</tspan><tspan x="1122.0" dy="17.2">Thicket experts</tspan></text>
+<rect x="12" y="210" width="144" height="108" rx="8" fill="#9a6a1c"/>
+<text x="84.0" y="260.0" font-size="15" fill="#ffffff" text-anchor="middle" font-weight="600"><tspan x="84.0" dy="0.0">Savanna</tspan></text>
+<text x="84.0" y="279.0" font-size="11.5" fill="#ffffff" text-anchor="middle" font-weight="400"><tspan x="84.0" dy="0.0">(planned)</tspan></text>
+<rect x="170" y="210" width="192" height="108" rx="8" fill="#fbf6ec" stroke="#bdbdbd"/>
+<text x="266.0" y="268.5" font-size="13.2" fill="#191919" text-anchor="middle" font-weight="400"><tspan x="266.0" dy="0.0">Bush encroachment</tspan></text>
+<line x1="364" y1="264.0" x2="382" y2="264.0" stroke="#555555" stroke-width="2" marker-end="url(#ah)"/>
+<rect x="384" y="210" width="192" height="108" rx="8" fill="#fbf6ec" stroke="#bdbdbd"/>
+<text x="480.0" y="251.5" font-size="13.2" fill="#191919" text-anchor="middle" font-weight="400"><tspan x="480.0" dy="0.0">Woody plants thicken;</tspan><tspan x="480.0" dy="17.2">grass layer and fires</tspan><tspan x="480.0" dy="17.2">decline</tspan></text>
+<line x1="578" y1="264.0" x2="596" y2="264.0" stroke="#555555" stroke-width="2" marker-end="url(#ah)"/>
+<rect x="598" y="210" width="192" height="108" rx="8" fill="#fbf6ec" stroke="#bdbdbd"/>
+<text x="694.0" y="251.5" font-size="13.2" fill="#191919" text-anchor="middle" font-weight="400"><tspan x="694.0" dy="0.0">Woody cover compared</tspan><tspan x="694.0" dy="17.2">with the cover expected</tspan><tspan x="694.0" dy="17.2">for that rainfall</tspan></text>
+<line x1="792" y1="264.0" x2="810" y2="264.0" stroke="#555555" stroke-width="2" marker-end="url(#ah)"/>
+<rect x="812" y="210" width="192" height="108" rx="8" fill="#fbf6ec" stroke="#bdbdbd"/>
+<text x="908.0" y="251.5" font-size="13.2" fill="#191919" text-anchor="middle" font-weight="400"><tspan x="908.0" dy="0.0">Woody cover and canopy</tspan><tspan x="908.0" dy="17.2">height (Sentinel-1 &amp; 2,</tspan><tspan x="908.0" dy="17.2">GEDI), multi-year trends</tspan></text>
+<line x1="1006" y1="264.0" x2="1024" y2="264.0" stroke="#555555" stroke-width="2" marker-end="url(#ah)"/>
+<rect x="1026" y="210" width="192" height="108" rx="8" fill="#fbf6ec" stroke="#bdbdbd"/>
+<text x="1122.0" y="260.0" font-size="13.2" fill="#191919" text-anchor="middle" font-weight="400"><tspan x="1122.0" dy="0.0">Map of departure from</tspan><tspan x="1122.0" dy="17.2">reference woody cover</tspan></text>
+<rect x="12" y="340" width="144" height="108" rx="8" fill="#9a6a1c"/>
+<text x="84.0" y="390.0" font-size="15" fill="#ffffff" text-anchor="middle" font-weight="600"><tspan x="84.0" dy="0.0">Savanna</tspan></text>
+<text x="84.0" y="409.0" font-size="11.5" fill="#ffffff" text-anchor="middle" font-weight="400"><tspan x="84.0" dy="0.0">(planned)</tspan></text>
+<rect x="170" y="340" width="192" height="108" rx="8" fill="#fbf6ec" stroke="#bdbdbd"/>
+<text x="266.0" y="390.0" font-size="13.2" fill="#191919" text-anchor="middle" font-weight="400"><tspan x="266.0" dy="0.0">Overgrazing and</tspan><tspan x="266.0" dy="17.2">trampling</tspan></text>
+<line x1="364" y1="394.0" x2="382" y2="394.0" stroke="#555555" stroke-width="2" marker-end="url(#ah)"/>
+<rect x="384" y="340" width="192" height="108" rx="8" fill="#fbf6ec" stroke="#bdbdbd"/>
+<text x="480.0" y="381.5" font-size="13.2" fill="#191919" text-anchor="middle" font-weight="400"><tspan x="480.0" dy="0.0">Perennial grasses lost;</tspan><tspan x="480.0" dy="17.2">bare ground and</tspan><tspan x="480.0" dy="17.2">erosion increase</tspan></text>
+<line x1="578" y1="394.0" x2="596" y2="394.0" stroke="#555555" stroke-width="2" marker-end="url(#ah)"/>
+<rect x="598" y="340" width="192" height="108" rx="8" fill="#fbf6ec" stroke="#bdbdbd"/>
+<text x="694.0" y="390.0" font-size="13.2" fill="#191919" text-anchor="middle" font-weight="400"><tspan x="694.0" dy="0.0">Grass cover and growth</tspan><tspan x="694.0" dy="17.2">per unit of rainfall</tspan></text>
+<line x1="792" y1="394.0" x2="810" y2="394.0" stroke="#555555" stroke-width="2" marker-end="url(#ah)"/>
+<rect x="812" y="340" width="192" height="108" rx="8" fill="#fbf6ec" stroke="#bdbdbd"/>
+<text x="908.0" y="381.5" font-size="13.2" fill="#191919" text-anchor="middle" font-weight="400"><tspan x="908.0" dy="0.0">Bare-ground fraction;</tspan><tspan x="908.0" dy="17.2">rainfall-adjusted</tspan><tspan x="908.0" dy="17.2">productivity trends</tspan></text>
+<line x1="1006" y1="394.0" x2="1024" y2="394.0" stroke="#555555" stroke-width="2" marker-end="url(#ah)"/>
+<rect x="1026" y="340" width="192" height="108" rx="8" fill="#fbf6ec" stroke="#bdbdbd"/>
+<text x="1122.0" y="390.0" font-size="13.2" fill="#191919" text-anchor="middle" font-weight="400"><tspan x="1122.0" dy="0.0">Map of grazing-related</tspan><tspan x="1122.0" dy="17.2">degradation</tspan></text>
+<text x="620.0" y="478" font-size="13" fill="#555555" text-anchor="middle" font-weight="400"><tspan x="620.0" dy="0.0">Experts guide every step: they confirm the pressures, describe the natural reference state, and check that the final map makes ecological sense.</tspan></text>
+</svg>

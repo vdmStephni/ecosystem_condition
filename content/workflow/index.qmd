@@ -3,81 +3,171 @@ title: "Workflow"
 bibliography: references.bib
 ---
 
-## General Approach
+::: {.callout-note appearance="simple"}
+## Now accepted in *Ecological Applications*
 
-This workflow was developed for the [SBAPP](https://science.uct.ac.za/seec/sbapp-ecological-condition) project to facilitate efficient assessment of ecosystem condition within the project timeline. It is available as a [preprint](https://ecoevorxiv.org/repository/view/12666/). The paper describes a reproducible, expert-guided RS-based workflow for assessing ecosystem condition and is summarised shortly in the steps below. Assessing the condition of ecosystems requires a multidisciplinery approach. There are numerous ways to approach this problem, but our workflow provides a consistent way to map ecosystem condition across diverse biomes, while still allowing indicators and remote-sensing metrics that are context dependent and make ecological sense. It is designed to support ecosystem risk assessment (e.g., RLE criteria focused on degradation and biotic disruption), ecosystem accounting (e.g., repeated measures relative to a reference condition), as well as protected area and restoration prioritisation.
+The workflow on this page has been peer reviewed and accepted for publication (currently in production):
 
-A growing range of models and tools for estimating ecosystem condition with satellite data has emerged over the past decade and continues to evolve rapidly. Although most biophysical models were not designed specifically for condition assessment, many produce outputs that can be used directly or adapted for this purpose. However, because the field is broad and methods vary, there is no single, widely accepted guide on which tools and platforms to use. Synthesising guidance from applied use cases, such as [ecosystem accounting](https://seea.un.org/ecosystem-accounting)[@edens2022], and the [Red List of Ecosystems](https://iucnrle.org/), helps clarify the requirements for robust ecosystem condition assessment and highlights emerging best practices[@nicholsonthomas2025].
+van der Merwe, S., Visser, V., Seymour, C.L., Hoffman, M.T., Moncrieff, G.R., Slingsby, J.A., Steytler, J., Potts, A.J., Powell, M., Palmer, A.R. & Skowno, A.L. (2026). Ecosystem condition assessments: A context-specific workflow to integrate local expert knowledge and remote sensing. *Ecological Applications* (in press)[@vandermerwe2026workflow].
 
-Ecosystem condition is interpreted as a **continuum** from transformed to intact (Fig. 1), rather than a set of rigid categories.
+The data and code are openly available on [Zenodo](https://doi.org/10.5281/zenodo.23940580)[@vandermerwe2026zenodo]. An earlier version is available as a [preprint](https://ecoevorxiv.org/repository/view/12666/); we will link to the published article once it is online.
+:::
 
-![](imgs/SBAPP_workflow.jpg)
+## In a nutshell
+
+Despite decades of conservation science, a deceptively simple question remains hard to answer: *how do we know whether an ecosystem is in good or poor condition?* Our answer is a six-step recipe. It does not prescribe one indicator or one satellite product for every ecosystem. Instead, it standardises **the decisions** that every assessment has to make: who the experts are, which pressures matter, what the ecosystem looks like when it is healthy, what changes when it degrades, how that change can be seen from space, and how the final map is checked. Local experts guide every step.
+
+::: callout-tip
+## Why does this matter for citizen scientists and land managers?
+
+National land cover maps show where natural vegetation has been ploughed, built on or planted with trees. They do not show whether the "natural" veld that remains is healthy or degraded. In South Africa, about 78% of the country is still mapped as "natural", but much of it has been degraded by pressures such as overgrazing, bush encroachment, invasive plants or altered fire. This workflow is designed to find that hidden degradation.
+:::
+
+## General approach
+
+This workflow was developed for the [SBAPP](https://science.uct.ac.za/seec/sbapp-ecological-condition) project to assess ecosystem condition consistently across very different biomes, while still allowing indicators and remote sensing (RS) metrics to differ between ecosystems so that they make ecological sense. It is designed to support ecosystem risk assessment (e.g. the Red List of Ecosystems criteria for environmental degradation and disruption of biotic processes), ecosystem accounting (repeated measures relative to a reference condition), and protected area and restoration prioritisation.
+
+A growing range of models and tools for estimating ecosystem condition from satellite data has emerged over the past decade. Although most biophysical products were not designed specifically for condition assessment, many can be used directly or adapted. Because the field is broad and methods vary, there is no single, widely accepted guide on which tools to use. Synthesising guidance from applied use cases, such as [ecosystem accounting](https://seea.un.org/ecosystem-accounting)[@edens2022] and the [Red List of Ecosystems](https://iucnrle.org/)[@iucn2024], helps clarify what a robust condition assessment needs[@nicholsonthomas2025].
+
+Ecosystem condition is interpreted as a **continuum** from fully collapsed (e.g. converted to an orchard) to intact (Fig. 1), rather than as a few rigid categories.
+
+![Figure 1. The continuum of ecosystem condition illustrated for Albany Thicket, from converted land (left) to intact thicket (right), as seen in the field (top) and from satellite imagery (bottom). A Savanna version of this figure is shown on the [Savanna page](../savanna/index.qmd).](imgs/SBAPP_workflow.jpg)
 
 ## What makes this approach different?
 
-We combine expert knowledge with remote sensing data. Many attempts to map ecosystem condition either (a) map *pressures* (e.g., human modification), or (b) map *ecosystem properties* (structure/function) without diagnosing which pressures matter most in a particular ecosystem. We use a **hybrid** approach by first identifying key pressures and how they change ecosystems and then choose indicators and remote-sensing metrics that can realistically detect those changes. We iteratively validate and refine with expert review and (where possible) field evidence.
+Many attempts to map ecosystem condition either (a) map *pressures* (e.g. the Global Human Modification index), or (b) map *ecosystem properties* (structure or function) without first diagnosing which pressures matter in a particular ecosystem. We use a **hybrid** approach: we first identify the key pressures and how they change the ecosystem (the *degradation pathway*), and only then choose indicators and satellite metrics that can realistically detect those changes. Experts review the results and, where possible, field evidence is used to validate them.
 
-## The general workflow
+The workflow complements, rather than replaces, existing national systems such as Norway's Index-Based Ecological Condition Assessment[@jakobsson2021] and Australia's Habitat Condition Assessment System[@harwood2016]. Those methods can be used in Steps 4–6, while Steps 1–3 provide the ecosystem-specific foundation: the natural reference state, the relevant pressures and the expected degradation pathways. In other words, our main contribution is not a new analytical method, but a **reproducible decision process** for applying suitable methods while retaining ecological meaning.
 
-![](imgs/Workflow%20diagrams.jpg){width="775"}
+## The six steps
 
-### Step 1 — Define assessment units and identify relevant experts
+![Figure 2. The six-step, expert-guided workflow for producing spatial ecosystem condition assessments from remote sensing data. Steps 1–3 build the ecological theory for an ecosystem; Steps 4–6 make it operational. Expert knowledge informs every step, and the dashed arrow shows that mapping and validation (Step 6) can send the assessment back to refine the indicators (Step 4). Reproduced from van der Merwe et al. (2026, *Ecological Applications*).](imgs/eap_fig1_workflow.png){width="850"}
 
-Choose ecologically meaningful units (e.g., ecosystem types or ecosystem functional groups) and involve experts who can co-define reference ecosystem condition, key pressures, and interpret indicators. Effective ecosystem condition assessments require both (i) an ecologically meaningful typology of assessment units and (ii) a spatial map of those units (their current and/or potential extent).
+Throughout, we use **natural reference state** for the ecological benchmark that describes the expected composition, structure and function of an ecosystem under minimal human modification, and **intact** for sites or mapped pixels assigned to the highest condition class relative to that benchmark. Because open-access satellite data that can detect species composition are still in their infancy, the workflow focuses on vegetation **structure and function**.
 
-In South Africa, we use the [National Vegetation Map 2024](https://bgis.sanbi.org/vegmap) as the ecosystem map and typology, with ecosystem types hierarchically nested within bioregions and then biomes. In countries where such a product does not yet exist, the [Global Ecosystem Typology](https://global-ecosystems.org/) and associated [Global Ecosystem Atlas](https://globalecosystemsatlas.org/) provide an ideal starting point as the typology and map for this workflow, with ecosystems (at level 5) nested hierarchically within realms at the top, biomes below that and ecosystem functional groups at level 3 and regional subgroups at level 4. South African bioregions may be cross referenced to GET level 3 or 4, depending on the biome.
+### Step 1 — Select ecologically meaningful assessment units and identify relevant experts
 
-### Step 2 — Identify key pressures and change pathways
+Start with a literature review and identify local ecological experts who will help throughout the process. Experts are typically ecologists with ecosystem-specific knowledge, a publication record, extensive field experience and, ideally, some experience with RS. They co-define the degradation pathways, natural reference states and indicators, and supply or validate training data and condition maps. We recommend following the structured expert-elicitation standards in the Red List of Ecosystems guidelines[@iucn2024].
 
-Screen threats using the [IUCN Threat Classification Scheme](https://www.iucnredlist.org/resources/threat-classification-scheme) ([Fig. 2](#fig1)) to identify the main pressures in the assessment unit. In South Africa the South African National Land Cover or other global land cover products already capture outright transformation by the key habitat loss drivers: crop production, urban development, plantations and mining[@skowno2021]. Our focus targets more subtle degradation within natural land cover classes, such as in rangelands, which are typically driven by land use and other global change drivers such as unsustainable herbivory, invasive species, altered fire regimes, and climate change. The goal is to identify pressure gradients that may be measured with RS data, such as woodiness gradients in grasslands that may represent bush encroachment or invasive woody plant density. that plausibly drive degradation in the unit (e.g., unsustainable herbivory, bush encroachment, invasive plants, altered fire regimes). This step should produce a shared conceptual model of “what changes when the ecosystem degrades?”.
+An **assessment unit** is a mapped ecosystem type, or an ecologically justified group of ecosystem types, within which condition is evaluated against a shared natural reference state and pressure–response pathway. Effective assessments need both (i) an ecologically meaningful typology of units and (ii) a map of those units.
 
-![Figure 2. Key pressures per biome in South Africa, summarised from the full list of pressures in the IUCN Threat Classification Scheme, which include both historical and present pressures. The top rows, represent pressures that can already be measured using national land cover products, while the remaining categories, highlighted by the grey box, still require dedicated data development. Pressures were scored from zero to five, where five represents the most severe impact relative to extent and severity within each biome, while zero represents little to no impact. The scoring of the land cover categories in the top rows was based on the proportion of land covered by each class (see Skowno et al. 2019), while the remainder of classes were calculated as the median score of the authors. Scores are intended as a first-pass, biome-level synthesis. Pressures can vary among ecosystem types or bioregions within a biome. IOCB: Indian Ocean Coastal Belt.](imgs/pressures.png){#fig1}
+In South Africa, we use the [National Vegetation Map](https://bgis.sanbi.org/vegmap) as the ecosystem map and typology, with ecosystem types nested within bioregions and biomes. Vegetation types are used as ecosystem types because they were classified on both floristics and abiotic conditions such as geology, soils and climate. Where no national map exists, the [Global Ecosystem Typology](https://global-ecosystems.org/) and the [Global Ecosystem Atlas](https://globalecosystemsatlas.org/) are a good starting point.
 
-### Step 3 — Define a reference condition
+> **Arid Thicket case study:** three Arid Thicket experts with a combined 100 years of experience in the biome took part, and the five Arid Thicket ecosystem types in the National Vegetation Map 2024 formed the assessment unit. Experts were consulted by email, online meetings and at the Thicket Forum conferences in 2024–2026.
 
-Define what “intact” (or benchmark) condition means for the unit, ideally across natural variability (seasonality, disturbance/recovery cycles, rainfall gradients). Reference sites should be documented and defensible. We start by developing conceptual theoretical models (Fig. 3) for each bioregion in a biome, which helps to interpret and identify the ecological drivers of different stable states, to differentiate intact vegetation states from degraded states.
+### Step 2 — Identify key pressures
 
-![Figure 3. Conceptual assembly model of Valley Thicket vegetation to illustrate how the key ecological traits and the drivers that shape ecosystem traits within this bioregion can be summarised in this step.](imgs/valley_get.png){width="799"}
+A **pressure** is an external activity or process acting directly on an ecosystem that can change its biotic or abiotic state (e.g. livestock browsing, woody encroachment, altered fire). Screen pressures using the [IUCN Threats Classification Scheme](https://www.iucnredlist.org/resources/threat-classification-scheme) together with the literature and expert consultation (Fig. 3). In South Africa, national land cover products already capture outright conversion by crops, urban development, plantations and mining[@skowno2021]. The workflow therefore targets the subtler degradation **within natural land cover**, typically in rangelands, driven by livestock management, invasive species, altered fire regimes and climate change.
+
+The goal is to identify the **degradation pathway**: the causal sequence linking a pressure to changes in ecosystem composition, structure or function, and hence to declining condition. This step should produce a shared conceptual model of "what changes when the ecosystem degrades?". Because pressures differ among biomes, with Grassland, the Indian Ocean Coastal Belt and Fynbos most affected nationally, this step shapes all later choices.
+
+![Figure 3. Key pressures per biome in South Africa, summarised from the full list of pressures in the IUCN Threats Classification Scheme, including historical and contemporary pressures. The top rows can already be measured with national land cover products; the categories in the grey box still require dedicated data development. Pressures were scored from 0 (not present) to 5 (most severe impact relative to extent and severity within each biome). Scores are a first-pass, biome-level synthesis, and pressures vary among ecosystem types and bioregions within a biome. IOCB: Indian Ocean Coastal Belt. Reproduced from van der Merwe et al. (2026, *Ecological Applications*).](imgs/eap_fig2_pressures.jpg)
+
+> **Arid Thicket case study:** livestock production, through historical and continued chronic browsing by goats and sheep, is the key pressure. Degraded Arid Thicket is not detected in the national land cover data; most of it is mapped as "low shrubland" or "natural grassland".
+
+### Step 3 — Define the natural reference state
+
+Without clear benchmarks, condition assessment becomes arbitrary. The natural reference state provides the ecological baseline from which deviation is measured. Describe it with experts for each assessment unit, state its natural range of variability, and identify example **natural reference sites**. These sites are later used as training or reference points, so they should be documented and defensible.
+
+Many South African ecosystems are dynamic and vary naturally with fire, rainfall and herbivory. To avoid confusing natural fluctuation with degradation, reference sites should be sampled across environmental gradients and, in disturbance-driven ecosystems, combined with multi-year time series. We also develop conceptual models of each bioregion (Fig. 4) that show the drivers of intact and degraded states.
+
+![Figure 4. Conceptual assembly model of Valley Thicket, showing how the key ecological traits and the drivers that shape them can be summarised in this step.](imgs/valley_get.png){width="799"}
+
+> **Arid Thicket case study:** the natural reference state was described from the literature and confirmed by experts, then made operational with **425 natural reference sites** spread across the east–west environmental gradient. The sites came from fence-line contrasts and were checked by the experts on high-resolution imagery.
 
 ### Step 4 — Select ecosystem-specific indicators of condition
 
-Translate ecological understanding into measurable indicators (structure/function and, where feasibl, composition). Choose a small, defensible set of indicators that reflects how the focal ecosystem works (key structures and processes, and composition where feasible), and that can plausibly shift along the expected degradation or recovery pathways. A practical way to do this is to start from a conceptual ecosystem or bioregion model (Step 3), then map each major pressure (Step 2) to (i) a mechanism (what changes first), (ii) a measurable symptom, and (iii) an indicator that is sensitive, interpretable, and scalable (with a clear direction of change)[@rowland2018]. Reviews of ecosystem-condition indicator practice show that most applications converge on structural and functional indicators (e.g., vegetation cover/biomass/height, fragmentation, fire or flooding regimes, productivity/phenology stability)[@nicholsonthomas2025a], while compositional indicators are often more data-limited and used where suitable proxies[@clements2026] or monitoring data exist.
+Indicators translate ecological understanding into measurable variables. The guiding questions are *"What changes when this ecosystem degrades?"* and *"Can we detect that change with remote sensing?"*. Ideally, an indicator should:
 
-There are numerous resources available to assist with indicator selection (see Key Resources below).
+1.  link to one or more key pressures identified in Step 2;
+2.  respond to a change in state (e.g. decline with degradation);
+3.  be detectable with RS or other spatial data; and
+4.  be understandable to both experts and end users such as conservation planners.
 
-### Step 5 — Choose remote-sensing metrics and data sources
+Focus on foundational species, keystone species and ecosystem engineers, whose loss can trigger visible cascading effects. In disturbance-driven ecosystems, time-series indicators that account for natural seasonal and year-to-year dynamics should be preferred over single snapshots. Most applications use structural and functional indicators (e.g. vegetation cover, biomass, height, fire regime, productivity)[@nicholsonthomas2025a], whereas compositional indicators are usually limited by data[@clements2026]. Several resources can help with indicator selection[@rowland2018].
 
-Select Earth-observation data and derived metrics that can actually detect (at the right grain and frequency) the indicators chosen in Step 4, prioritising time-series approaches wherever condition is expressed as departures from normal dynamics rather than single-date states. Guidance from ecosystem assessment frameworks emphasises making sensor and metric choices deductively and *a priori* from the conceptual model: match each indicator to the most appropriate observation type (e.g., optical indices for greenness and phenology; SAR for structure and moisture sensitivity; thermal for surface energy stress; fragmentation metrics from classified land cover)[@rowland2018a][@murray2018], then test whether the signal is separable from climate-driven variability and observation noise. Recent syntheses[@nicholsonthomas2025b] on ecosystem-condition monitoring also highlight the value of combining complementary datasets (multi-sensor, multi-resolution) and using robust summaries (seasonal metrics, anomalies relative to local baselines, trajectory and breakpoint measures), with validation against field or very-high-resolution reference data wherever possible, because many remote-sensing products were not built “for condition” but can be adapted effectively when the link to ecosystem processes is explicit and uncertainty is carried through the workflow.
+> **Arid Thicket case study:** loss of canopy cover and increasing bare-soil exposure were confirmed as the main visible outcomes of chronic browsing. As the ecosystem engineer *Portulacaria afra* (spekboom) is browsed out, closed-canopy thicket turns into remnant trees in a matrix of ephemeral plants, or bare soil in the dry season.
 
-------------------------------------------------------------------------
+### Step 5 — Select appropriate remote sensing metrics
 
-## Two complementary mapping approaches (used in Step 5)
+Choose satellite data and derived metrics that can detect the indicators from Step 4 at the right grain and frequency. Consider spatial resolution, temporal resolution (single season versus multi-year), sensor type (optical, radar, LiDAR) and ecological suitability (e.g. soil-adjusted vegetation indices in arid systems)[@rowland2018a; @murray2018]. A transparent **indicator–metric matrix**, built from the literature and expert input, makes these choices explicit. Where possible, approaches should be sensor-agnostic so that time series survive changes to satellite missions. Methods that standardise for seasonality and climate, such as phenology metrics, matched-season comparisons and multi-year baselines, are especially valuable.
+
+Recent **satellite embeddings**, such as Google's AlphaEarth Foundations dataset, compress multi-sensor, multi-temporal observations into 64 numbers per 10 m pixel[@brown2025]. They reduce pre-processing and work well with expert training data, but they have no inherent ecological meaning. Indicator-based design, reference states and expert validation are therefore still needed to interpret them (see [Key concepts](../overview/index.qmd)).
+
+> **Arid Thicket case study:** because canopy loss and bare-soil exposure occur together, the experts suggested testing the AlphaEarth embeddings as a single multivariate measure of their combined signal. Converted land and water were masked using the national land cover (2022). For every remaining pixel we calculated the **cosine distance** from the average ("centroid") embedding of the 425 natural reference sites: 0 means the pixel looks like the reference, larger values mean greater departure.
+
+#### Two complementary mapping approaches
 
 ::: callout-note
-### A) Deviation-from-reference
+### A) Deviation from reference
 
-This approach treats ecosystem condition as statistical distance from an intact benchmark. We first define reference sites (or a reference “envelope”) that represent the desired state for a given ecosystem type and environmental setting (see e.g. [@harwood2016a], then quantify how far each pixel or sampling unit deviates from the reference spectral, phenological, structural, geospatial or embedding signature. The output is typically a continuous, spatially explicit “severity” surface that is easy to interpret and communicate (higher deviation = lower condition), and can be stratified by ecosystem functional group to avoid confounding natural variation with degradation. As a simple example, ff overgrazing is the dominant pressures in a landscape, and it leads to consistent loss in perennial vegetation cover beyond the natural seasonal varaition, deviation in NDVI from sustainable grazed intact sites may be calculated. It is especially useful where clear intact reference areas exist and where you want transparency over complex model behaviour, but it depends heavily on good reference selection and careful handling of climate/seasonality effects in highly seasonal or disturbance-driven ecosystems.
+Condition is treated as statistical distance from an intact benchmark. Reference sites (or a reference "envelope") represent the natural reference state for an ecosystem type and environmental setting[@harwood2016a]. We then quantify how far each pixel deviates from the reference spectral, phenological, structural or embedding signature. The output is a continuous "severity" surface that is easy to communicate (higher deviation = lower condition), and can be stratified by ecosystem type to avoid confusing natural variation with degradation. For example, if overgrazing is the dominant pressure and it consistently reduces perennial vegetation cover beyond natural seasonal variation, the deviation in a vegetation index from sustainably grazed intact sites can be calculated. This approach is data-efficient and transparent, but depends heavily on good reference sites and careful handling of climate and seasonality.
 
-The [Habitat Condition Assessment System](https://research.csiro.au/biodiversity-knowledge/projects/hcas/) for Australia is good example of such an approach (see Harwood et al. 2016), where habitats that occur in similar abiotic conditions, should have similar spectral signatures, and if not, the difference may be due to non-natural disturbance and thus a difference in habitat condition. Condition is then estimated as the deviation from those expected “intact” signatures within comparable environments, where larger deviations indicate lower habitat condition for biodiversity. This type of approach does not specifically focus on key pressures (e.g. invasive species), but rather overall habitat condition.
+Australia's [Habitat Condition Assessment System](https://research.csiro.au/biodiversity-knowledge/projects/hcas/) is a good example: habitats in similar abiotic conditions should have similar spectral signatures, so differences may indicate non-natural disturbance[@harwood2016].
 
 ### B) Spatial modelling (predictive)
 
-Spatial modelling learns empirical relationships between remotely sensed predictors (e.g., time-series indices, SAR structure proxies, texture, disturbance metrics) plus environmental covariates (e.g., rainfall, soils, topography) and training labels that represent condition (field scores, expert points, or mapped degradation classes)[@bell2021][@sengani]. Models such as random forests can capture non-linear interactions associated with degradation states, extrapolate across large areas, and integrate multiple pressure signals into a single prediction, often with internal validation and variable-importance diagnostics. This approach is powerful when training data are reasonably representative and you need prediction beyond the sampled footprint, but it can be less interpretable than reference-based methods and is sensitive to biased training data, leakage of land-use proxies, and non-stationarity (e.g., climate-driven shifts that change relationships over time).
+Spatial models learn the relationships between remotely sensed predictors (e.g. time-series indices, radar, texture, embeddings) plus environmental covariates and training labels that represent condition (field scores, expert points or mapped degradation classes)[@bell2021; @sengani]. Models such as Random Forests capture non-linear patterns, can integrate several pressure signals, and provide internal validation and uncertainty estimates. The approach is powerful when training data are representative, but it can be less interpretable and is sensitive to biased training data and to relationships that change over time. The [Albany Thicket](../thicket/index.qmd) assessment used this approach.
 :::
 
-In practice, the approaches pair well. Reference-based deviation surfaces can guide training design and provide an interpretable baseline, while predictive models can improve coverage and integrate multiple indicators, provided appropriate ecosystem stratification, validation, and uncertainty reporting is applied.
+In practice the approaches pair well: deviation surfaces can guide training design and provide an interpretable baseline, while predictive models can improve coverage and integrate several indicators, provided that ecosystem stratification, validation and uncertainty reporting are applied.
 
-------------------------------------------------------------------------
+### Step 6 — Map and validate ecosystem condition
 
-### Step 6 — Set thresholds and produce ecosystem condition maps
+We recommend producing continuous, spatially explicit severity surfaces, and converting them to categories only when reporting requires it, for example in ecosystem accounts or Red List assessments. Categories also make validation easier, because experts can more reliably place a site in one of a few classes than give it a precise score.
 
-We recommend producing continuous, spatially explicit severity surfaces (e.g., per pixel or sampling unit), and only converting these to categories when reporting requirements make this necessary. Following the RLE guidelines, continuous measures can be calibrated to relative severity by expressing change proportionally along a gradient from a defined reference state (low severity) toward a defined collapsed state (high severity), and then summarised as the proportion of the ecosystem’s distribution that exceeds specified severity thresholds. For instance, woody cover can be mapped as a continuous fractional cover layer[@venter2018], with severity represented as increasing departure from reference woody cover (e.g., near-zero in intact grassland). Where thresholds are needed, these continuous surfaces can be reclassified into severity bands using ecologically defensible breakpoints (e.g., cover levels linked to reduced herbaceous biomass or shifts in fire behaviour), ideally grounded in expert knowledge and supported by state-and-transition models rather than arbitrary statistical cut-offs.
+Thresholds between classes should be ecologically meaningful and informed by published evidence, expert knowledge and, where relevant, state-and-transition models, rather than by statistics alone. Where enough expert-labelled observations exist, candidate thresholds can be compared by how well the mapped classes agree with the expert classes, for example with **quadratic weighted kappa**, which penalises confusing intact with severe more than confusing neighbouring classes[@fleiss1973]. For Red List Criterion D, classes can additionally be related to the proportional change from the natural reference state towards collapse for each pressure[@iucn2024]. Uncertainty must always be quantified, and iterative expert review keeps the map consistent with ecological understanding.
+
+> **Arid Thicket case study:** uncertainty from the choice of reference sites was tested with 100 bootstrap centroids. Three experts provided another **425 independently labelled sites** ("intact", "moderately browsed", "severely browsed"), which were used to test the distance metric and to choose thresholds. The final map was reviewed visually by the experts and compared with known fence-line contrasts.
+
+## Case study results: Arid Thicket
+
+Arid Thicket was chosen as the proof of concept because its main degradation pathway is well documented and visible from space: chronic browsing by goats removes palatable succulents, opens the canopy and exposes bare soil, turning near-impenetrable thicket into an open "pseudo-savanna". Unlike strongly seasonal grassy ecosystems, Arid Thicket stays evergreen and does not burn naturally, so seasonal greening and browning are less likely to be mistaken for degradation.
+
+::: {.grid}
+::: {.g-col-12 .g-col-md-6}
+**What we found**
+
+-   The natural reference centroid was **stable**: resampling the reference sites changed it very little (bootstrap uncertainty was low across most of the area).
+-   Among reference sites, distance was **unrelated to rainfall or temperature**, so the metric was not simply tracking climate.
+-   Distance increased with browsing intensity (Spearman's ρ = 0.634): median 0.103 at intact sites, 0.190 at moderately browsed sites and 0.325 at severely browsed sites (Fig. 6).
+-   Thresholds of **0.139** (intact/moderate) and **0.256** (moderate/severe) gave the best agreement with the experts (weighted κ = 0.647).
+:::
+
+::: {.g-col-12 .g-col-md-6}
+**What it means**
+
+-   Of the 787,272 ha of remaining natural Arid Thicket, **75.3% was severely browsed**, 18.3% moderately browsed and only **6.4% intact**.
+-   Severe browsing was most extensive in Escarpment (82.1%) and Sundays Arid Thicket (78.8%); the small Albany Arid Thicket was mostly intact (75.1%).
+-   None of this degradation is visible in national land cover data.
+-   Across a fence line, the intact side had a mean distance of 0.09 versus 0.32 on the heavily browsed side (Fig. 7).
+:::
+:::
+
+![Figure 5. Embeddings-based ecosystem condition for Arid Thicket. (a) Mean cosine distance from the natural reference centroid (lower = more similar to the natural reference state). (b) Bootstrap uncertainty: the pixel-wise standard deviation across 100 bootstrap replicates; values were generally low. (c) Expert-calibrated condition classes. Reproduced from van der Merwe et al. (2026, *Ecological Applications*).](imgs/eap_fig3_arid_thicket_condition.jpg){width="760"}
+
+![Figure 6. Cosine distance from the natural reference state at 425 expert-labelled sites. Distance increases from intact (n = 81) to moderately (n = 115) and severely browsed sites (n = 229), although the classes overlap, as expected along a continuum. Data from van der Merwe et al. (2026).](imgs/eap_distance_by_browsing_class.jpg){width="560"}
+
+![Figure 7. A fence-line contrast in Arid Thicket. (a) Location of the proof-of-concept site; (b) drone photograph (© Alastair J. Potts) showing intact thicket on one side of the fence and the open "pseudo-savanna" state on the heavily browsed side; (c) satellite imagery; (d) cosine distance to the natural reference sites (green = closed-canopy intact vegetation, brown = open, degraded vegetation). Map and imagery in (a) and (c): Esri World Imagery (Esri, Maxar, Earthstar Geographics and the GIS User Community). Reproduced from van der Merwe et al. (2026, *Ecological Applications*).](imgs/eap_fig4_fenceline.jpg){width="760"}
+
+## When does this work well, and when is it harder?
+
+The Arid Thicket case study shows that **deviation from a natural reference state** is a data-efficient way to map condition when three conditions are met:
+
+1.  natural reference sites can be identified;
+2.  one pressure dominates the degradation pathway; and
+3.  the ecological response produces a clear remotely sensed signal.
+
+A distance metric shows *how different* a place is, not *why*. Departures can also reflect soils, topography, old fields, drought mortality, ecotones or errors in the vegetation map, so expert interpretation and supporting evidence remain essential.
+
+In **disturbance-driven ecosystems** such as Savanna, Grassland and Fynbos, a recently burnt but healthy site can look very different from a mature one, while a degraded site can still look "natural" from space. Here the workflow treats **each pressure–response pathway as a separate layer of evidence**: for example, fire regime disruption assessed through fire frequency, seasonality and post-fire recovery, and overgrazing through bare ground, loss of palatable species or reduced herbaceous cover. Multi-year time series help to describe the normal range of ecosystem behaviour. See the [Savanna page](../savanna/index.qmd) for how we plan to do this.
 
 ## Known challenges
 
--   **Natural variability vs degradation**: seasonal cycles, rainfall variability, fire recovery and disturbance history can mimic degradation signals. We prefer time-series and phenology metrics and interpret everything relative to reference expectations.
--   **Unit definition matters**: if the ecosystem unit is mapped too broadly, condition signals get blurred. We document the chosen units and revise if experts disagree.
--   **Remote sensing is proxy-based**: we lean heavily on expert interpretation and transparent assumptions, and we treat uncertainty as a first-class output.
+-   **Natural variability versus degradation**: seasonal cycles, rainfall variability, fire recovery and disturbance history can mimic degradation. We prefer time-series and phenology metrics and interpret everything relative to reference expectations.
+-   **Unit definition matters**: if the assessment unit is too broad, condition signals blur. Heterogeneous units may need separate reference centroids for each ecosystem type, or comparison with the nearest reference sites.
+-   **Expertise is unevenly spread**: the depth of expert input behind each assessment should be reported with its results. Where the same experts define the reference state and label the validation data, validation is not fully independent; future work should add independent experts, field data or geolocated landscape photographs scored by several people.
+-   **Remote sensing is proxy-based**: we rely on expert interpretation and transparent assumptions, and we report uncertainty as an output in its own right. Long-term monitoring also needs reference and training data to be updated as ecosystems change.
 
 ------------------------------------------------------------------------
 

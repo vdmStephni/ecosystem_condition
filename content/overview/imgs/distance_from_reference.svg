@@ -1,0 +1,224 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1180 430" width="1180" height="430" font-family="Poppins, 'Open Sans', Arial, sans-serif" role="img" aria-labelledby="t2 d2">
+<title id="t2">Measuring distance from the natural reference state</title>
+<desc id="d2">Each pixel has a 64-number satellite fingerprint. The fingerprints of intact reference sites are averaged; a pixel whose fingerprint points in nearly the same direction has a small cosine distance, while a pixel with a different pattern has a large distance.</desc>
+<rect width="1180" height="430" fill="#ffffff"/>
+<defs><marker id="a1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker></defs>
+<text x="20" y="32" font-size="17" fill="#191919" text-anchor="start" font-weight="600"><tspan x="20" dy="0.0">1. Every 10 m pixel has a satellite 'fingerprint'</tspan></text>
+<text x="20" y="54" font-size="13" fill="#555555" text-anchor="start" font-weight="400"><tspan x="20" dy="0.0">64 numbers that summarise a year of satellite observations (AlphaEarth embeddings)</tspan></text>
+<circle cx="30" cy="104" r="8" fill="#2f7d32"/>
+<text x="46" y="100" font-size="14" fill="#191919" text-anchor="start" font-weight="600"><tspan x="46" dy="0.0">Natural reference</tspan></text>
+<text x="46" y="118" font-size="12" fill="#555555" text-anchor="start" font-weight="400"><tspan x="46" dy="0.0">average of intact sites</tspan></text>
+<rect x="200.0" y="82" width="5.4" height="46" fill="#d7dfe7"/>
+<rect x="206.2" y="82" width="5.4" height="46" fill="#e8d0be"/>
+<rect x="212.4" y="82" width="5.4" height="46" fill="#dae1e8"/>
+<rect x="218.6" y="82" width="5.4" height="46" fill="#d2dbe5"/>
+<rect x="224.8" y="82" width="5.4" height="46" fill="#9cb7d4"/>
+<rect x="231.0" y="82" width="5.4" height="46" fill="#dbe1e8"/>
+<rect x="237.2" y="82" width="5.4" height="46" fill="#e0ac85"/>
+<rect x="243.4" y="82" width="5.4" height="46" fill="#e9d5c6"/>
+<rect x="249.6" y="82" width="5.4" height="46" fill="#e1b08c"/>
+<rect x="255.8" y="82" width="5.4" height="46" fill="#ebdfd7"/>
+<rect x="262.0" y="82" width="5.4" height="46" fill="#e9d6c9"/>
+<rect x="268.2" y="82" width="5.4" height="46" fill="#ece3dd"/>
+<rect x="274.4" y="82" width="5.4" height="46" fill="#5a8cbf"/>
+<rect x="280.6" y="82" width="5.4" height="46" fill="#e4bb9e"/>
+<rect x="286.8" y="82" width="5.4" height="46" fill="#e8d0be"/>
+<rect x="293.0" y="82" width="5.4" height="46" fill="#e8d0bf"/>
+<rect x="299.2" y="82" width="5.4" height="46" fill="#588abe"/>
+<rect x="305.4" y="82" width="5.4" height="46" fill="#5387bd"/>
+<rect x="311.6" y="82" width="5.4" height="46" fill="#9fb9d5"/>
+<rect x="317.8" y="82" width="5.4" height="46" fill="#c5d2e1"/>
+<rect x="324.0" y="82" width="5.4" height="46" fill="#eadcd1"/>
+<rect x="330.2" y="82" width="5.4" height="46" fill="#eaebed"/>
+<rect x="336.4" y="82" width="5.4" height="46" fill="#e8cfbd"/>
+<rect x="342.6" y="82" width="5.4" height="46" fill="#b5c8dc"/>
+<rect x="348.8" y="82" width="5.4" height="46" fill="#eadcd1"/>
+<rect x="355.0" y="82" width="5.4" height="46" fill="#e9d7c9"/>
+<rect x="361.2" y="82" width="5.4" height="46" fill="#b3c7db"/>
+<rect x="367.4" y="82" width="5.4" height="46" fill="#d9884c"/>
+<rect x="373.6" y="82" width="5.4" height="46" fill="#e7cdba"/>
+<rect x="379.8" y="82" width="5.4" height="46" fill="#dfa77d"/>
+<rect x="386.0" y="82" width="5.4" height="46" fill="#b7c9dd"/>
+<rect x="392.2" y="82" width="5.4" height="46" fill="#acc2d9"/>
+<rect x="398.4" y="82" width="5.4" height="46" fill="#d0dae4"/>
+<rect x="404.6" y="82" width="5.4" height="46" fill="#e5e8eb"/>
+<rect x="410.8" y="82" width="5.4" height="46" fill="#e6c8b3"/>
+<rect x="417.0" y="82" width="5.4" height="46" fill="#ebdfd7"/>
+<rect x="423.2" y="82" width="5.4" height="46" fill="#c6d4e1"/>
+<rect x="429.4" y="82" width="5.4" height="46" fill="#99b5d3"/>
+<rect x="435.6" y="82" width="5.4" height="46" fill="#c0cfdf"/>
+<rect x="441.8" y="82" width="5.4" height="46" fill="#dfa57b"/>
+<rect x="448.0" y="82" width="5.4" height="46" fill="#a6bed7"/>
+<rect x="454.2" y="82" width="5.4" height="46" fill="#ebdfd7"/>
+<rect x="460.4" y="82" width="5.4" height="46" fill="#e9d5c6"/>
+<rect x="466.6" y="82" width="5.4" height="46" fill="#6a96c4"/>
+<rect x="472.8" y="82" width="5.4" height="46" fill="#edebe9"/>
+<rect x="479.0" y="82" width="5.4" height="46" fill="#dea073"/>
+<rect x="485.2" y="82" width="5.4" height="46" fill="#3b77b5"/>
+<rect x="491.4" y="82" width="5.4" height="46" fill="#d1dbe5"/>
+<rect x="497.6" y="82" width="5.4" height="46" fill="#e5e8eb"/>
+<rect x="503.8" y="82" width="5.4" height="46" fill="#a6bed7"/>
+<rect x="510.0" y="82" width="5.4" height="46" fill="#e8d0bf"/>
+<rect x="516.2" y="82" width="5.4" height="46" fill="#e8eaec"/>
+<rect x="522.4" y="82" width="5.4" height="46" fill="#6c97c5"/>
+<rect x="528.6" y="82" width="5.4" height="46" fill="#e4bda0"/>
+<rect x="534.8" y="82" width="5.4" height="46" fill="#e6c6af"/>
+<rect x="541.0" y="82" width="5.4" height="46" fill="#e2b695"/>
+<rect x="547.2" y="82" width="5.4" height="46" fill="#dc9866"/>
+<rect x="553.4" y="82" width="5.4" height="46" fill="#ead8cc"/>
+<rect x="559.6" y="82" width="5.4" height="46" fill="#ede7e3"/>
+<rect x="565.8" y="82" width="5.4" height="46" fill="#7ba1c9"/>
+<rect x="572.0" y="82" width="5.4" height="46" fill="#e6c9b4"/>
+<rect x="578.2" y="82" width="5.4" height="46" fill="#b8cadd"/>
+<rect x="584.4" y="82" width="5.4" height="46" fill="#c6d3e1"/>
+<rect x="590.6" y="82" width="5.4" height="46" fill="#7ea3ca"/>
+<circle cx="30" cy="196" r="8" fill="#7aa860"/>
+<text x="46" y="192" font-size="14" fill="#191919" text-anchor="start" font-weight="600"><tspan x="46" dy="0.0">Pixel A</tspan></text>
+<text x="46" y="210" font-size="12" fill="#555555" text-anchor="start" font-weight="400"><tspan x="46" dy="0.0">similar pattern</tspan></text>
+<rect x="200.0" y="174" width="5.4" height="46" fill="#b8cadd"/>
+<rect x="206.2" y="174" width="5.4" height="46" fill="#eadbd0"/>
+<rect x="212.4" y="174" width="5.4" height="46" fill="#ebdfd6"/>
+<rect x="218.6" y="174" width="5.4" height="46" fill="#8fafd0"/>
+<rect x="224.8" y="174" width="5.4" height="46" fill="#6c97c5"/>
+<rect x="231.0" y="174" width="5.4" height="46" fill="#e3e7ea"/>
+<rect x="237.2" y="174" width="5.4" height="46" fill="#da8c53"/>
+<rect x="243.4" y="174" width="5.4" height="46" fill="#e6c8b2"/>
+<rect x="249.6" y="174" width="5.4" height="46" fill="#eadacf"/>
+<rect x="255.8" y="174" width="5.4" height="46" fill="#b1c6db"/>
+<rect x="262.0" y="174" width="5.4" height="46" fill="#e8cfbc"/>
+<rect x="268.2" y="174" width="5.4" height="46" fill="#e6e9ec"/>
+<rect x="274.4" y="174" width="5.4" height="46" fill="#3673b3"/>
+<rect x="280.6" y="174" width="5.4" height="46" fill="#dfa67c"/>
+<rect x="286.8" y="174" width="5.4" height="46" fill="#e3b898"/>
+<rect x="293.0" y="174" width="5.4" height="46" fill="#e7cdba"/>
+<rect x="299.2" y="174" width="5.4" height="46" fill="#608fc1"/>
+<rect x="305.4" y="174" width="5.4" height="46" fill="#6290c1"/>
+<rect x="311.6" y="174" width="5.4" height="46" fill="#d3dce6"/>
+<rect x="317.8" y="174" width="5.4" height="46" fill="#d9e0e7"/>
+<rect x="324.0" y="174" width="5.4" height="46" fill="#e8d0bf"/>
+<rect x="330.2" y="174" width="5.4" height="46" fill="#ece5df"/>
+<rect x="336.4" y="174" width="5.4" height="46" fill="#e9eaec"/>
+<rect x="342.6" y="174" width="5.4" height="46" fill="#dfe4e9"/>
+<rect x="348.8" y="174" width="5.4" height="46" fill="#e6c7b0"/>
+<rect x="355.0" y="174" width="5.4" height="46" fill="#e7cbb6"/>
+<rect x="361.2" y="174" width="5.4" height="46" fill="#739cc7"/>
+<rect x="367.4" y="174" width="5.4" height="46" fill="#dc9662"/>
+<rect x="373.6" y="174" width="5.4" height="46" fill="#e3ba9c"/>
+<rect x="379.8" y="174" width="5.4" height="46" fill="#e8cfbc"/>
+<rect x="386.0" y="174" width="5.4" height="46" fill="#b1c5db"/>
+<rect x="392.2" y="174" width="5.4" height="46" fill="#ced9e4"/>
+<rect x="398.4" y="174" width="5.4" height="46" fill="#a5bdd7"/>
+<rect x="404.6" y="174" width="5.4" height="46" fill="#e8d1c0"/>
+<rect x="410.8" y="174" width="5.4" height="46" fill="#e4bc9f"/>
+<rect x="417.0" y="174" width="5.4" height="46" fill="#ece3dc"/>
+<rect x="423.2" y="174" width="5.4" height="46" fill="#d1dbe5"/>
+<rect x="429.4" y="174" width="5.4" height="46" fill="#aec4da"/>
+<rect x="435.6" y="174" width="5.4" height="46" fill="#c4d2e1"/>
+<rect x="441.8" y="174" width="5.4" height="46" fill="#da8c53"/>
+<rect x="448.0" y="174" width="5.4" height="46" fill="#91b0d0"/>
+<rect x="454.2" y="174" width="5.4" height="46" fill="#ede9e5"/>
+<rect x="460.4" y="174" width="5.4" height="46" fill="#e4bea2"/>
+<rect x="466.6" y="174" width="5.4" height="46" fill="#6b97c4"/>
+<rect x="472.8" y="174" width="5.4" height="46" fill="#d5dee6"/>
+<rect x="479.0" y="174" width="5.4" height="46" fill="#da8b52"/>
+<rect x="485.2" y="174" width="5.4" height="46" fill="#6c97c5"/>
+<rect x="491.4" y="174" width="5.4" height="46" fill="#c3d1e0"/>
+<rect x="497.6" y="174" width="5.4" height="46" fill="#b7cadd"/>
+<rect x="503.8" y="174" width="5.4" height="46" fill="#a1bbd6"/>
+<rect x="510.0" y="174" width="5.4" height="46" fill="#e9d4c4"/>
+<rect x="516.2" y="174" width="5.4" height="46" fill="#dfe4e9"/>
+<rect x="522.4" y="174" width="5.4" height="46" fill="#9ab6d3"/>
+<rect x="528.6" y="174" width="5.4" height="46" fill="#e9d3c4"/>
+<rect x="534.8" y="174" width="5.4" height="46" fill="#e0aa83"/>
+<rect x="541.0" y="174" width="5.4" height="46" fill="#e8d2c1"/>
+<rect x="547.2" y="174" width="5.4" height="46" fill="#e0aa82"/>
+<rect x="553.4" y="174" width="5.4" height="46" fill="#e7cbb6"/>
+<rect x="559.6" y="174" width="5.4" height="46" fill="#e7cebb"/>
+<rect x="565.8" y="174" width="5.4" height="46" fill="#97b4d2"/>
+<rect x="572.0" y="174" width="5.4" height="46" fill="#e5c2a8"/>
+<rect x="578.2" y="174" width="5.4" height="46" fill="#bccdde"/>
+<rect x="584.4" y="174" width="5.4" height="46" fill="#cbd7e3"/>
+<rect x="590.6" y="174" width="5.4" height="46" fill="#91b0d0"/>
+<circle cx="30" cy="288" r="8" fill="#9a5a24"/>
+<text x="46" y="284" font-size="14" fill="#191919" text-anchor="start" font-weight="600"><tspan x="46" dy="0.0">Pixel B</tspan></text>
+<text x="46" y="302" font-size="12" fill="#555555" text-anchor="start" font-weight="400"><tspan x="46" dy="0.0">different pattern</tspan></text>
+<rect x="200.0" y="266" width="5.4" height="46" fill="#c6d3e1"/>
+<rect x="206.2" y="266" width="5.4" height="46" fill="#e4bda1"/>
+<rect x="212.4" y="266" width="5.4" height="46" fill="#e9d6c8"/>
+<rect x="218.6" y="266" width="5.4" height="46" fill="#d2dbe5"/>
+<rect x="224.8" y="266" width="5.4" height="46" fill="#e7e9ec"/>
+<rect x="231.0" y="266" width="5.4" height="46" fill="#e9d5c7"/>
+<rect x="237.2" y="266" width="5.4" height="46" fill="#d36b1f"/>
+<rect x="243.4" y="266" width="5.4" height="46" fill="#e4bfa4"/>
+<rect x="249.6" y="266" width="5.4" height="46" fill="#e7ccb9"/>
+<rect x="255.8" y="266" width="5.4" height="46" fill="#dfe4e9"/>
+<rect x="262.0" y="266" width="5.4" height="46" fill="#e9d7ca"/>
+<rect x="268.2" y="266" width="5.4" height="46" fill="#dfa67c"/>
+<rect x="274.4" y="266" width="5.4" height="46" fill="#3976b5"/>
+<rect x="280.6" y="266" width="5.4" height="46" fill="#dea275"/>
+<rect x="286.8" y="266" width="5.4" height="46" fill="#d36b1f"/>
+<rect x="293.0" y="266" width="5.4" height="46" fill="#2b6cb0"/>
+<rect x="299.2" y="266" width="5.4" height="46" fill="#2b6cb0"/>
+<rect x="305.4" y="266" width="5.4" height="46" fill="#6b97c4"/>
+<rect x="311.6" y="266" width="5.4" height="46" fill="#c6d4e1"/>
+<rect x="317.8" y="266" width="5.4" height="46" fill="#dce2e8"/>
+<rect x="324.0" y="266" width="5.4" height="46" fill="#dfe4e9"/>
+<rect x="330.2" y="266" width="5.4" height="46" fill="#e6c6ae"/>
+<rect x="336.4" y="266" width="5.4" height="46" fill="#e4bca0"/>
+<rect x="342.6" y="266" width="5.4" height="46" fill="#82a6cc"/>
+<rect x="348.8" y="266" width="5.4" height="46" fill="#d36b1f"/>
+<rect x="355.0" y="266" width="5.4" height="46" fill="#e4bfa4"/>
+<rect x="361.2" y="266" width="5.4" height="46" fill="#7da3ca"/>
+<rect x="367.4" y="266" width="5.4" height="46" fill="#da8e57"/>
+<rect x="373.6" y="266" width="5.4" height="46" fill="#eadcd1"/>
+<rect x="379.8" y="266" width="5.4" height="46" fill="#e0ab84"/>
+<rect x="386.0" y="266" width="5.4" height="46" fill="#2b6cb0"/>
+<rect x="392.2" y="266" width="5.4" height="46" fill="#7da2ca"/>
+<rect x="398.4" y="266" width="5.4" height="46" fill="#e5c0a5"/>
+<rect x="404.6" y="266" width="5.4" height="46" fill="#729bc7"/>
+<rect x="410.8" y="266" width="5.4" height="46" fill="#e7cdb9"/>
+<rect x="417.0" y="266" width="5.4" height="46" fill="#dea073"/>
+<rect x="423.2" y="266" width="5.4" height="46" fill="#e8d0bf"/>
+<rect x="429.4" y="266" width="5.4" height="46" fill="#e5c5ad"/>
+<rect x="435.6" y="266" width="5.4" height="46" fill="#2b6cb0"/>
+<rect x="441.8" y="266" width="5.4" height="46" fill="#e4bda0"/>
+<rect x="448.0" y="266" width="5.4" height="46" fill="#85a8cd"/>
+<rect x="454.2" y="266" width="5.4" height="46" fill="#e3b696"/>
+<rect x="460.4" y="266" width="5.4" height="46" fill="#da8d54"/>
+<rect x="466.6" y="266" width="5.4" height="46" fill="#2b6cb0"/>
+<rect x="472.8" y="266" width="5.4" height="46" fill="#dfa378"/>
+<rect x="479.0" y="266" width="5.4" height="46" fill="#d4dce6"/>
+<rect x="485.2" y="266" width="5.4" height="46" fill="#7fa4cb"/>
+<rect x="491.4" y="266" width="5.4" height="46" fill="#3f79b6"/>
+<rect x="497.6" y="266" width="5.4" height="46" fill="#ede9e6"/>
+<rect x="503.8" y="266" width="5.4" height="46" fill="#e8d0be"/>
+<rect x="510.0" y="266" width="5.4" height="46" fill="#eadacf"/>
+<rect x="516.2" y="266" width="5.4" height="46" fill="#ece5e0"/>
+<rect x="522.4" y="266" width="5.4" height="46" fill="#baccde"/>
+<rect x="528.6" y="266" width="5.4" height="46" fill="#e2b391"/>
+<rect x="534.8" y="266" width="5.4" height="46" fill="#e7ccb8"/>
+<rect x="541.0" y="266" width="5.4" height="46" fill="#d36b1f"/>
+<rect x="547.2" y="266" width="5.4" height="46" fill="#d36b1f"/>
+<rect x="553.4" y="266" width="5.4" height="46" fill="#eeeceb"/>
+<rect x="559.6" y="266" width="5.4" height="46" fill="#d36b1f"/>
+<rect x="565.8" y="266" width="5.4" height="46" fill="#2b6cb0"/>
+<rect x="572.0" y="266" width="5.4" height="46" fill="#da8d55"/>
+<rect x="578.2" y="266" width="5.4" height="46" fill="#9eb8d4"/>
+<rect x="584.4" y="266" width="5.4" height="46" fill="#d3dce5"/>
+<rect x="590.6" y="266" width="5.4" height="46" fill="#c3d1e0"/>
+<text x="200" y="370" font-size="12" fill="#555555" text-anchor="start" font-weight="400"><tspan x="200" dy="0.0">Colours show each of the 64 values (blue = low, orange = high).</tspan></text>
+<text x="650" y="32" font-size="17" fill="#191919" text-anchor="start" font-weight="600"><tspan x="650" dy="0.0">2. Compare the direction of the patterns</tspan></text>
+<text x="650" y="54" font-size="13" fill="#555555" text-anchor="start" font-weight="400"><tspan x="650" dy="0.0">Cosine distance = 1 − cos(angle between fingerprints)</tspan></text>
+<line x1="690" y1="360" x2="1140" y2="360" stroke="#bdbdbd"/><line x1="700" y1="370" x2="700" y2="70" stroke="#bdbdbd"/>
+<line x1="700" y1="360" x2="981.9" y2="257.4" stroke="#2f7d32" stroke-width="4" marker-end="url(#a1)"/>
+<text x="989.9077862357725" y="251.39395700229937" font-size="13" fill="#191919" text-anchor="start" font-weight="600"><tspan x="989.9077862357725" dy="0.0">Natural reference</tspan></text>
+<line x1="700" y1="360" x2="881.1" y2="173.5" stroke="#7aa860" stroke-width="4" marker-end="url(#a1)"/>
+<text x="889.1264609871935" y="167.4706319898803" font-size="13" fill="#191919" text-anchor="start" font-weight="600"><tspan x="889.1264609871935" dy="0.0">Pixel A: distance 0.10 (typical of intact sites)</tspan></text>
+<line x1="700" y1="360" x2="788.3" y2="142.2" stroke="#9a5a24" stroke-width="4" marker-end="url(#a1)"/>
+<text x="796.2875275859211" y="136.21498565611725" font-size="13" fill="#191919" text-anchor="start" font-weight="600"><tspan x="796.2875275859211" dy="0.0">Pixel B: distance 0.33 (typical of severely browsed sites)</tspan></text>
+<path d="M831.6,312.1 A140,140 0 0,0 797.5,259.6" stroke="#7aa860" stroke-width="2" fill="none"/>
+<path d="M775.2,332.6 A80,80 0 0,0 730.1,285.9" stroke="#9a5a24" stroke-width="2" fill="none"/>
+<text x="852" y="264" font-size="12" fill="#555555" text-anchor="start" font-weight="400"><tspan x="852" dy="0.0">smaller angle</tspan></text>
+<text x="714" y="268" font-size="12" fill="#555555" text-anchor="start" font-weight="400"><tspan x="714" dy="0.0">larger angle</tspan></text>
+<text x="650" y="400" font-size="12.5" fill="#555555" text-anchor="start" font-weight="400"><tspan x="650" dy="0.0">0 = same pattern as intact; larger values = more different. Experts then set thresholds</tspan><tspan x="650" dy="16.2">(0.139 and 0.256 in Arid Thicket) to map intact, moderate and severe condition.</tspan></text>
+</svg>

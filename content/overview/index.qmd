@@ -3,83 +3,182 @@ title: "Key concepts"
 bibliography: references.bib
 ---
 
-## What we mean by “ecological condition” and "ecosystem condition"
+## What we mean by "ecological condition" and "ecosystem condition"
 
-While there are various interpretations, "ecological condition" is a general ecological term for the state or quality of an ecosystem, habitat or site, based on how its species, communities, and ecological processes, compare to expected natural patterns for that unit. "Ecosystem condition" usually refers to the same concept, but has an inherent spatial unit of "ecosystem type". Following Keith et al. (2020)[@keith2020], who expanded on the SEEA EA definition of ecosystem condition, we define ecosystem condition as the “quality of an ecosystem that may reflect multiple values, measured in terms of its abiotic and biotic characteristics across a range of temporal and spatial scales. Quality is assessed with respect to ecosystem structure, function and composition, which underpin the ecological integrity of the ecosystem”. In practice, remote sensing is currently strongest for detecting *structure and function* (e.g., cover, biomass proxies, phenology, productivity), while composition usually needs field data and expert interpretation.
+While there are various interpretations, "ecological condition" is a general ecological term for the state or quality of an ecosystem, habitat or site, based on how its species, communities and ecological processes compare to expected natural patterns for that unit. "Ecosystem condition" usually refers to the same concept, but has an inherent spatial unit, the "ecosystem type". Following Keith et al. (2020)[@keith2020], who expanded on the SEEA EA definition, we define ecosystem condition as the "quality of an ecosystem that may reflect multiple values, measured in terms of its abiotic and biotic characteristics across a range of temporal and spatial scales. Quality is assessed with respect to ecosystem structure, function and composition, which underpin the ecological integrity of the ecosystem". In practice, remote sensing is currently strongest for detecting *structure and function* (e.g. cover, biomass proxies, phenology, productivity), while composition usually needs field data and expert interpretation.
+
+Put simply: **ecosystem condition describes how far an ecosystem has moved away from how it looks and works when it is healthy.** We think of it as a continuum rather than a few boxes (Fig. 1).
+
+![Figure 1. Ecosystem condition is a continuum, from fully collapsed (e.g. thicket replaced by an orchard, left) to intact (right). The photos show Albany Thicket; see the [Savanna page](../savanna/index.qmd) for a savanna version.](imgs/continuum_lowres.jpg)
 
 ## Why map ecosystem condition?
 
-To accurately assess the state of biodiversity, we need to monitor the expansion and contractions of natural habitat. Therefore, the spatial extent is the contextual unit for understanding ecological condition. Once we have the remaining extent, the unit of which is ecosystem type for our purposes, we can assess and monitor the ecological integrity of the natural remnants. South Africa has a longstanding ecosystem map and land-cover products for tracking **habitat loss**, but many pressures occur *within remaining natural area.* For example, unsustainable grazing, woody encroachment, invasive species or altered fire regimes which can reduce ecosystem integrity even when land cover still looks “natural” on a map.
+To accurately assess the state of biodiversity, we need to monitor both the expansion and contraction of natural habitat, and the quality of what remains. South Africa has long-standing ecosystem maps and land-cover products for tracking **habitat loss**, but many pressures act *within the remaining natural area*: unsustainable grazing and browsing, woody encroachment, invasive species or altered fire regimes can all reduce ecosystem integrity while the land still looks "natural" on a land cover map. About 78% of South Africa is still classified as natural, yet our first assessments show that much of this area is degraded. In Albany Thicket, for example, land cover data showed only 6.9% of the mapped extent as converted, whereas our condition map showed that half was severely degraded[@vandermerwe2026thicket].
 
-Ecosystem condition maps help identify where ecosystems remain relatively intact and where degradation is occurring within natural areas. They provide critical information for conservation planning, restoration prioritisation, and monitoring progress towards global biodiversity and land degradation targets. Spatially explicit condition assessments also improve our ability to understand ecosystem change over time and support more informed environmental decision-making.
+Ecosystem condition maps show where ecosystems remain relatively intact and where degradation is occurring within natural areas. They provide critical information for conservation planning, restoration prioritisation, and tracking progress towards national and global biodiversity and land degradation targets. We summarised a repeatable, context-specific approach to map ecosystem condition (see [Workflow](../workflow/index.qmd))[@vandermerwe2026workflow].
 
-We summarised a general repeatable, context-specific approach to map ecosystem condition so that it can be used for conservation planning, restoration prioritisation, ecological research and national reporting (see Workflow).
+## Key concepts at a glance
 
-## Challenges in defining reference state
+| Concept | In plain language | Read more |
+|------------------------|------------------------------|------------------|
+| Natural reference state | What the ecosystem looks like and how it works when it is healthy | [below](#natural-reference-state-and-intact) |
+| Pressure | Something people do (or cause) that changes the ecosystem, e.g. overgrazing | [below](#pressures-and-degradation-pathways) |
+| Degradation pathway | The chain of changes a pressure sets off | [below](#pressures-and-degradation-pathways) |
+| Indicator | A feature of the ecosystem that changes along that pathway, e.g. canopy cover | [below](#indicators-and-satellite-metrics) |
+| Satellite metric | How we measure the indicator from space, e.g. a vegetation index | [below](#indicators-and-satellite-metrics) |
+| Space-for-time | Using side-by-side places (e.g. across a fence) instead of waiting decades | [below](#space-for-time-fence-lines-and-piospheres) |
+| Satellite embedding | A 64-number "fingerprint" of each 10 m pixel | [below](#satellite-embeddings-a-landscape-fingerprint) |
+| Design-based area estimate | Map areas corrected using independent checks of the map | [below](#checking-the-map-validation-and-area-estimates) |
+| Relative severity | How far a site has moved from healthy towards collapse (0–100%) | [below](#from-condition-maps-to-the-red-list-of-ecosystems) |
+
+## Concepts explained
+
+### Natural reference state and "intact"
+
+The **natural reference state** is the ecological benchmark: the expected composition, structure and function of an ecosystem under minimal human modification[@vandermerwe2026workflow]. It is described with experts and the literature, and includes the natural range of variation (for example after fire, or between wet and dry years). **Natural reference sites** are real places that match that description; they anchor the satellite analysis. We use the word **intact** for sites or map pixels assigned to the highest condition class relative to the benchmark.
+
+The concept of a reference state is well established in restoration ecology[@durbecq2020], and international [standards](https://www.ser.org/page/serstandards/international-standards-for-the-practice-of-ecological-restoration.htm) for describing reference ecosystems[@gann2019] are a useful starting point for condition assessments too.
+
+### Pressures and degradation pathways
+
+A **pressure** is an external activity or process acting directly on an ecosystem that can change its living or non-living features, for example livestock browsing, woody encroachment, invasive plants or altered fire. A **degradation pathway** is the causal chain linking a pressure to changes in composition, structure or function. Naming the pathway first is what keeps a condition map ecologically meaningful: it tells us *what* to look for from space (Fig. 2).
+
+![Figure 2. From pressure to condition map. Each row follows one pressure through the workflow steps: what changes in the ecosystem, which indicator captures that change, how it can be measured from satellites, and the resulting map. The Arid Thicket row is the published case study; the Savanna rows are planned.](imgs/pressure_to_map.svg)
+
+Where several pressures act together, as in savannas and grasslands, we map **each pressure–response pathway as a separate layer of evidence** rather than searching for one metric that captures everything.
+
+### Indicators and satellite metrics
+
+An **indicator** is a measurable feature of the ecosystem that responds to the pressure (e.g. canopy cover, bare ground, grass cover, fire frequency). A **satellite metric** is how we detect or approximate that indicator from space (e.g. a vegetation index, woody cover fraction, burned-area frequency, or distance from a reference "fingerprint"). Good indicators link to a key pressure, change in a known direction with degradation, can be detected with remote sensing, and make sense to both experts and land managers.
+
+### Space-for-time: fence lines and piospheres
+
+We rarely have detailed records of what a place looked like decades ago. Instead, we compare places that share the same rainfall, soils and slope but differ in land-use history. This is called **space-for-time substitution**. Two examples are especially useful:
+
+-   **Fence-line contrasts**: the vegetation on either side of a fence has had different grazing or browsing histories (Fig. 3).
+-   **Piospheres**: gradients of increasing damage towards livestock watering points, where animals concentrate (Fig. 4).
+
+![Figure 3. A fence-line contrast in Arid Thicket: more intact, spekboom-rich thicket on the left, and the degraded "pseudo-savanna" state on the right, where chronic browsing has removed palatable plants. (© Alastair Potts)](../thicket/imgs/fence3_lowres.jpg)
+
+![Figure 4. Piospheres seen from space: degradation radiates out from livestock watering points, and fence lines separate areas with different browsing histories.](../thicket/imgs/gradient_lowres.jpg){width="600"}
+
+### Alternative stable states and thresholds
+
+Some ecosystems do not recover on their own once a threshold is crossed. In severely browsed Arid and Valley Thicket, for example, the share of the soil surface protected by litter falls from about 60% to less than 1%[@lechmere-oertel2005a], water infiltration drops more than a hundred-fold[@vanluijk2013], and canopy trees keep dying with little or no spontaneous recovery[@lechmere-oertel2005b]. Such an **alternative stable state** needs active restoration. State-and-transition models describe these states and the thresholds between them, and they help experts decide where to draw class boundaries on a condition map.
+
+### Satellite embeddings: a landscape fingerprint
+
+Satellite **embeddings** compress large volumes of satellite data (optical, radar, LiDAR, elevation and climate) into a short list of numbers for every pixel. The AlphaEarth Foundations dataset gives every 10 m pixel on land a vector of 64 values for each year[@brown2025]. You can think of it as a **landscape fingerprint**. The numbers have no ecological meaning on their own, but places that look and behave alike from space have similar fingerprints.
+
+We use embeddings in two ways:
+
+1.  **Distance from the reference** (Arid Thicket): average the fingerprints of natural reference sites and measure how different every other pixel is, using *cosine distance* (Fig. 5).
+2.  **Machine learning** (Albany Thicket): train a Random Forest model on expert-labelled points so that it learns which fingerprints belong to intact, moderately degraded or severely degraded vegetation.
+
+![Figure 5. How distance from the natural reference state is measured. Left: every pixel has a 64-number fingerprint. Right: cosine distance compares the *direction* of the fingerprints, so a pixel with a similar pattern to the reference has a small distance, and a pixel with a different pattern has a large distance. The values shown are typical of intact (0.10) and severely browsed (0.33) Arid Thicket.](imgs/distance_from_reference.svg)
+
+### Probabilities and a continuous condition index
+
+Machine learning models do not only predict a class; they also say how confident they are. In the Albany Thicket assessment, each pixel received a **probability** of being intact, moderate or severe. Where one class dominates, the model is confident; where probabilities are split, the pixel probably lies on a transition. We combine the probabilities into a **condition index** from 0 (severe) to 1 (intact), which keeps the gradual nature of degradation visible and is useful for spatial planning[@vandermerwe2026thicket].
+
+### Checking the map: validation and area estimates
+
+Every map contains errors. Simply counting the pixels in each class assumes that every pixel is correct, which can over- or underestimate the true area. **Design-based area estimation** corrects for this[@olofsson2014; @venter2024]:
+
+1.  draw a random sample of points from each mapped class (and ecosystem type);
+2.  ask independent experts (or field teams) to label each point without seeing the map;
+3.  use the agreement between map and experts to adjust the area of each class, with a confidence interval.
+
+::: callout-tip
+## A worked example
+
+In Albany Thicket, experts checked 2,378 random points. Of the points mapped as "severe", 86% were also labelled severe by the experts, but only 45% of the points mapped as "moderate" were confirmed as moderate; the rest were judged intact or severe. The design-based method uses these rates to re-allocate the area of each class, so the reported numbers (e.g. 50.8% severely degraded, 95% confidence interval 48.8–52.7%) account for the known errors in the map.
+:::
+
+## Challenges in defining reference states
 
 #### Why is it challenging?
 
-Defining ecosystem reference states remains one of the most challenging aspects of ecosystem condition assessment. Ecosystems are inherently dynamic, varying naturally across environmental gradients, disturbance regimes, climatic conditions, and time. Even ecosystems considered to be in “intact” condition may differ substantially in structure, composition, and function across regions or seasons. This makes it difficult to define a single universal benchmark for what constitutes a healthy or intact ecosystem.
+Defining ecosystem reference states remains one of the most challenging aspects of ecosystem condition assessment. Ecosystems are inherently dynamic, varying naturally across environmental gradients, disturbance regimes, climatic conditions and time. Even ecosystems considered intact may differ substantially in structure, composition and function across regions or seasons. This makes it difficult to define a single universal benchmark for what constitutes a healthy ecosystem.
 
-In addition, remotely sensed signals are strongly influenced by natural variability such as phenology, rainfall fluctuations, topography, and climate context, which can obscure degradation signals or lead to incorrect interpretations of ecosystem condition. For example, increases in vegetation cover following favourable rainfall after droughts may reflect short‐term climatic responses of weedy species rather than ecological recovery. This challenge is particularly important in arid and semi-arid ecosystems, where climatic variability strongly influences vegetation dynamics.
+In addition, remotely sensed signals are strongly influenced by natural variability such as phenology, rainfall fluctuations, topography and climate, which can obscure degradation signals or lead to incorrect interpretations. For example, increases in vegetation cover after good rains following a drought may reflect short-term responses of weedy species rather than ecological recovery. This challenge is particularly important in arid and semi-arid ecosystems.
 
-Defining reference states in grassy biomes presents additional challenges because these ecosystems are naturally highly dynamic and strongly shaped by disturbance regimes such as fire, grazing, drought, and seasonal rainfall variability. Fire in particular can dramatically alter vegetation cover, biomass, and spectral characteristics over short time periods, resulting in substantial temporal variability in remotely sensed signals even in relatively intact ecosystems. Consequently, recently burnt areas may appear degraded when interpreted from single-date imagery, despite representing a natural and essential ecological process. In these systems, long-term time-series analyses and contextual interpretation are especially important to distinguish natural disturbance dynamics from persistent ecological degradation.
+Defining reference states in grassy biomes is even harder, because these ecosystems are shaped by fire, grazing, drought and seasonal rainfall. Fire can dramatically change vegetation cover, biomass and spectral characteristics over short periods, so a recently burnt area may look degraded on single-date imagery, despite fire being a natural and essential process. Long time series and contextual interpretation are therefore especially important to distinguish natural disturbance from persistent degradation.
 
 #### How can we define reference states?
 
-Because of these complexities, defining ecologically meaningful reference states requires strong integration of ecological expertise and spatial data analysis. Experts with decades of field experience often have a well-developed understanding of what relatively intact ecosystems look like within a specific biome, including expected vegetation structure, composition, ecological processes, and variability across environmental gradients. This knowledge should form the foundation of reference-state selection.
+Because of these complexities, ecologically meaningful reference states require strong integration of ecological expertise and spatial data analysis. Experts with decades of field experience often have a well-developed understanding of what intact ecosystems look like within a biome, including expected structure, composition, ecological processes and variability. This knowledge should form the foundation of reference-state selection.
 
 **1) Make use of published vegetation descriptions**
 
-Descriptions from ecosystem classification systems such as the South African [National Vegetation Map](https://www.sanbi.org/biodiversity/foundations/national-vegetation-map/) and the [IUCN Global Ecosystem Typology (GET)](https://global-ecosystems.org/) can also provide an important foundation for defining reference states. These descriptions often summarise the expected vegetation structure, dominant growth forms and species, ecological processes, environmental setting, and disturbance regimes associated with relatively intact ecosystems, helping to contextualise both field observations and remotely sensed patterns.
+Descriptions from ecosystem classification systems such as the South African [National Vegetation Map](https://www.sanbi.org/biodiversity/foundations/national-vegetation-map/) and the [IUCN Global Ecosystem Typology (GET)](https://global-ecosystems.org/) summarise the expected vegetation structure, dominant growth forms and species, ecological processes, environmental setting and disturbance regimes of intact ecosystems, helping to contextualise field observations and remotely sensed patterns.
 
-**2) Involve biome experts to operationalise "intact state"**
+**2) Involve biome experts to operationalise the "intact state"**
 
-A practical way to operationalise reference states into assessments is through expert identification of intact or minimally degraded field sites that can serve as reference locations for model calibration and validation. Remote sensing metrics can then be extracted from these sites to characterise the spectral, structural, and temporal properties associated with intact condition to accompany the conceptual descriptions.
+A practical way to operationalise reference states is for experts to identify intact or minimally degraded sites that can serve as reference locations for model calibration and validation. Remote sensing metrics are then extracted from these sites to characterise the properties associated with intact condition.
 
-Importantly, reference states should not be represented by a single snapshot in time. Instead, multiple years of remotely sensed observations should be incorporated to capture natural temporal variability, particularly in highly dynamic ecosystems. Long-term time-series data are therefore critical for distinguishing persistent degradation trends from short-term climatic fluctuations.
-
-Sampling multiple reference sites across environmental gradients and summarising their variability in remote sensing metrics using measures such as means, ranges, and variance can help develop more realistic and ecologically defensible reference models. In cases where truly intact reference sites no longer exist, historical information, expert knowledge, and ecological understanding of ecosystem dynamics become particularly important for reconstructing plausible reference conditions.
-
-The concepts associated with reference state or reference condition (what we call "intact") is well embedded in the restoration ecology literature, and can be used to understand and define reference states in terms of ecosystem condition as well [@durbecq2020]. [Standards](https://www.ser.org/page/serstandards/international-standards-for-the-practice-of-ecological-restoration.htm) or best practices already exist for defining reference "communities"[@gann2019] in restoration ecology, and may also be used as a starting point to inform "intact" condition for ecosystem condition assessments.
+Reference states should not be represented by a single snapshot in time. Multiple years of observations should be used to capture natural variability, particularly in highly dynamic ecosystems. Sampling reference sites across environmental gradients and summarising their variability (e.g. means, ranges and variance) helps develop realistic and defensible reference models. Where truly intact sites no longer exist, historical information, expert knowledge and ecological understanding become particularly important for reconstructing plausible reference conditions.
 
 ## Key guidelines for this work
 
-While this research extends beyond developing data for ecosystem risk assessments and ecosystem accounting, there are useful guidelines available to navigate the broad subject matter of ecosystem condition. Two complementary global standards provide internationally recognised frameworks for recording and interpreting changes to ecosystems:
+While this research extends beyond ecosystem risk assessment and ecosystem accounting, there are useful guidelines to navigate the broad subject of ecosystem condition. Two complementary global standards provide internationally recognised frameworks for recording and interpreting changes to ecosystems:
 
--   The [IUCN Red List of Ecosystems](https://iucnrle.org/)[@keith2024] (RLE) and
+-   the [IUCN Red List of Ecosystems](https://iucnrle.org/)[@keith2024] (RLE); and
+-   the [UN System of Environmental-Economic Accounting – Ecosystem Accounting](https://seea.un.org/)[@edens2022] (SEEA EA).
 
--   [UN System of Environmental-Economic Accounting Ecosystem Accounting](https://seea.un.org/)[@edens2022] (SEEA EA),
+Both use the [IUCN Global Ecosystem Typology](https://global-ecosystems.org/)[@iucnglo2020] as their foundational ecosystem classification. The RLE assesses the risk of ecosystem collapse, whereas the SEEA EA links ecosystem change to the services that ecosystems provide to people and the economy. Both are headline indicators of the Kunming–Montreal Global Biodiversity Framework, and South Africa is a pioneer in implementing both. In SEEA EA, condition accounts record selected characteristics of ecosystems through time relative to a reference condition, bridging extent and services accounts. In the RLE, ecosystem condition is assessed under Criteria C (environmental degradation) and D (disruption of biotic processes), which combine the **severity** and **extent** of degradation relative to "collapse thresholds" (Fig. 6).
 
-Both make use of the [IUCN](https://global-ecosystems.org/)GET[@iucnglo2020] as their foundational ecosystem classification and maps. The RLE assesses biodiversity loss of ecosystems by quantifying the risk of ecosystem collapse, whereas the SEEA EA associates ecosystem change with the services provided to the economy or people. Both serve as headline indicators for the GBF for national and global reporting, with South Africa being a pioneer in implementing both standards. In SEEA EA, condition accounts record selected biophysical characteristics of ecosystems through time, typically relative to a reference condition, which provides the bridge between extent and services accounts. In the RLE, ecosystem condition is operationalised via Criteria C (environmental degradation) and D (disruption of biotic processes), which assess the severity and extent of degradation relative to “collapse thresholds” (Fig. 1).
+![Figure 6. Conceptualisation of Red List of Ecosystems Criteria C and D. For example, dense woody invasive species might affect 80% of the extent of an ecosystem at high severity, triggering a Critically Endangered status.](imgs/rle.jpg)
 
-![Figure 1. Conceptualisation of the Red List of Ecosystems Criterion C and D. For example woody invasive species cover might be at high density in 80% of the extent of an ecosystem, triggering a critically endangered threat status.](imgs/rle.jpg)
+### From condition maps to the Red List of Ecosystems
+
+Condition classes can be translated into **relative severity**: how far a site has moved from the natural reference state (0%) towards collapse (100%). In the Albany Thicket assessment, experts assigned moderate condition a relative severity of 60% and severe condition 90%, based on field evidence that severely browsed thicket has lost almost all landscape function. Under Criterion D3 (change since about 1750), an ecosystem type is then, for example, Endangered if at least 70% of its remaining natural extent is severely degraded. Applying this to the thicket map suggested that seven ecosystem types may warrant a higher threat status than currently listed[@vandermerwe2026thicket]. These are preliminary results: a formal Red List assessment considers all criteria.
 
 ## The SBAPP project
 
-Some research presented on this website were initiated and funded as part of a regional project that ends in 2027 called the [Spatial Biodiversity Assessment, Prioritization, and Planning (SBAPP)](https://www.sanbi.org/biodiversity/building-knowledge/biodiversity-monitoring-assessment/the-sbapp-regional-project/) in South Africa, Namibia, Malawi and Mozambique. Objective 4 of this project aims to map ecosystem condition and this website provides the workflows and first case studies produced during this project.
+Some of the research presented on this website was initiated and funded as part of a regional project that ends in 2027, the [Spatial Biodiversity Assessment, Prioritization, and Planning (SBAPP)](https://www.sanbi.org/biodiversity/building-knowledge/biodiversity-monitoring-assessment/the-sbapp-regional-project/) project in South Africa, Namibia, Malawi and Mozambique. Objective 4 of this project aims to map ecosystem condition, and this website presents the workflows and first case studies produced during the project.
 
-These databases will be used to inform how we monitor and report on:
+The resulting data will be used to inform how we monitor and report on:
 
--   [The IUCN Red List of Ecosystems](https://iucnrle.org/);
+-   [the IUCN Red List of Ecosystems](https://iucnrle.org/);
+-   [targets of the Kunming–Montreal Global Biodiversity Framework](https://www.post-2020indicators.org/);
+-   Land Degradation Neutrality targets of the UNCCD;
+-   restoration prioritisation; and
+-   strategic conservation planning.
 
--   [Targets for the Kunming – Montreal Global Biodiversity Framework](https://www.post-2020indicators.org/).
+### Outputs so far
 
--   Land Degradation Neutrality targets of the UNCCD.
+-   **Workflow paper** (accepted, *Ecological Applications*): a six-step, expert-guided workflow, demonstrated in Arid Thicket[@vandermerwe2026workflow]. See [Workflow](../workflow/index.qmd).
+-   **Albany Thicket condition map** (manuscript submitted for peer review): Random Forest models trained and validated by experts[@vandermerwe2026thicket]. See [Thicket](../thicket/index.qmd).
+-   **Savanna** (in planning): bioregions, pressures and a case study in Tzaneen Sour Bushveld. See [Savanna](../savanna/index.qmd).
 
--   Restoration prioritisation.
-
--   Strategic conservation planning
-
-### Definitions
+## Definitions
 
 Ecosystem condition, ecosystem health and ecosystem integrity are often used interchangeably.
 
-**Ecosystem condition (UN SEEA EA)**: "The quality of an ecosystem asset, measured through its biotic and abiotic characteristics, typically assessed relative to a defined reference condition and tracked over time"
+**Ecosystem condition (UN SEEA EA)**: "The quality of an ecosystem asset, measured through its biotic and abiotic characteristics, typically assessed relative to a defined reference condition and tracked over time".
 
-**Ecosystem integrity (IBPES):** "The ability of an ecosystem to support and maintain ecological processes and a diverse community of organisms. It is measured as the degree to which a diverse community of native organisms is maintained, and is used as a proxy for ecological resilience, intended as the capacity of an ecosystem to adapt in the face of stressors, while maintaining the functions of interest."
+**Ecosystem integrity (IPBES):** "The ability of an ecosystem to support and maintain ecological processes and a diverse community of organisms. It is measured as the degree to which a diverse community of native organisms is maintained, and is used as a proxy for ecological resilience, intended as the capacity of an ecosystem to adapt in the face of stressors, while maintaining the functions of interest."
 
-**Ecosystem Functional Group (from the Global Ecosystem Typology)**: A group of related ecosystems within a biome that share common ecological drivers, which in turn promote similar biotic traits that characterise the group. Derived from the top-down by subdivision of biomes.
+**Ecosystem Functional Group (Global Ecosystem Typology)**: a group of related ecosystems within a biome that share common ecological drivers, which in turn promote similar biotic traits. Derived from the top down by subdivision of biomes.
+
+**Assessment unit**: a mapped ecosystem type, or an ecologically justified group of ecosystem types, within which condition is evaluated against a shared natural reference state and pressure–response pathway.
+
+**Natural reference state**: the ecological benchmark describing the expected composition, structure and function of an ecosystem under minimal human modification.
+
+**Intact**: sites or mapped pixels assigned to the highest condition class relative to the natural reference state.
+
+**Pressure**: a proximate external activity, process or flux acting directly on an ecosystem and capable of changing its biotic or abiotic state.
+
+**Degradation pathway**: the causal sequence linking a pressure to changes in ecosystem composition, structure or function, and hence to declining ecosystem condition.
+
+**Converted (transformed)**: land where natural vegetation has been replaced by another land use, such as cultivation, plantations, mines or built-up areas. Assessed as habitat loss rather than degradation.
+
+**Piosphere**: the zone of altered vegetation and soils around a livestock watering point, where impacts decrease with distance from the water.
+
+**Satellite embedding**: a numeric vector produced by a deep-learning model that summarises many satellite observations of a pixel into a compact set of features.
+
+**Relative severity**: the degree of change in an ecological variable from the natural reference state (0%) to the collapsed state (100%), as used in Red List of Ecosystems Criteria C and D.
 
 ## References
 
