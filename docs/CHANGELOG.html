@@ -153,10 +153,15 @@ ul.task-list li input[type="checkbox"] {
   <ul>
   <li><a href="#changelog" id="toc-changelog" class="nav-link active" data-scroll-target="#changelog">Changelog</a>
   <ul>
-  <li><a href="#unreleased" id="toc-unreleased" class="nav-link" data-scroll-target="#unreleased">[Unreleased]</a>
+  <li><a href="#section" id="toc-section" class="nav-link" data-scroll-target="#section">2026-12-01</a>
   <ul class="collapse">
   <li><a href="#added" id="toc-added" class="nav-link" data-scroll-target="#added">Added</a></li>
   <li><a href="#changed" id="toc-changed" class="nav-link" data-scroll-target="#changed">Changed</a></li>
+  </ul></li>
+  <li><a href="#unreleased" id="toc-unreleased" class="nav-link" data-scroll-target="#unreleased">[Unreleased]</a>
+  <ul class="collapse">
+  <li><a href="#added-1" id="toc-added-1" class="nav-link" data-scroll-target="#added-1">Added</a></li>
+  <li><a href="#changed-1" id="toc-changed-1" class="nav-link" data-scroll-target="#changed-1">Changed</a></li>
   </ul></li>
   </ul></li>
   </ul>
@@ -170,10 +175,31 @@ ul.task-list li input[type="checkbox"] {
 
 <section id="changelog" class="level1">
 <h1>Changelog</h1>
-<section id="unreleased" class="level2">
-<h2 class="anchored" data-anchor-id="unreleased">[Unreleased]</h2>
+<section id="section" class="level2">
+<h2 class="anchored" data-anchor-id="section">2026-12-01</h2>
 <section id="added" class="level3">
 <h3 class="anchored" data-anchor-id="added">Added</h3>
+<ul>
+<li>Savanna page (<code>content/savanna/</code>): six bioregions with descriptions and openly licensed photos, bioregion map (NVM 2024 beta), Savanna condition-continuum illustration, pressure-mapping plan, Tzaneen Sour Bushveld case-study box, citizen-science section. Savanna added to the Biomes menu.</li>
+<li>Key concepts: plain-language concept sections (reference state, pressures and degradation pathways, space-for-time, embeddings and cosine distance, condition index, design-based area estimates, relative severity) with two new SVG illustrations.</li>
+<li>Workflow: published Figure 1 and Figure 2 from the <em>Ecological Applications</em> paper, Arid Thicket case-study results and figures.</li>
+<li>Illustration sources in <code>content/*/_illustration_src/</code> (ignored by Quarto).</li>
+</ul>
+</section>
+<section id="changed" class="level3">
+<h3 class="anchored" data-anchor-id="changed">Changed</h3>
+<ul>
+<li>Workflow page updated to the accepted <em>Ecological Applications</em> version (step names, definitions, Zenodo data link).</li>
+<li>Thicket page updated with final (2025) design-based results, validation, condition index and preliminary Red List D3 table from the submitted manuscript.</li>
+<li>Home page: “What’s new” box, new featured case studies, low-resolution card images.</li>
+<li>Heavy photos replaced with low-resolution JPEG copies on the edited pages.</li>
+</ul>
+</section>
+</section>
+<section id="unreleased" class="level2">
+<h2 class="anchored" data-anchor-id="unreleased">[Unreleased]</h2>
+<section id="added-1" class="level3">
+<h3 class="anchored" data-anchor-id="added-1">Added</h3>
 <ul>
 <li>Scaffolding for new website structure.</li>
 <li>Navigation bar with Home, Overview, Workflow, and Biomes dropdown.</li>
@@ -182,8 +208,8 @@ ul.task-list li input[type="checkbox"] {
 <li><code>references.bib</code> files in each content section.</li>
 </ul>
 </section>
-<section id="changed" class="level3">
-<h3 class="anchored" data-anchor-id="changed">Changed</h3>
+<section id="changed-1" class="level3">
+<h3 class="anchored" data-anchor-id="changed-1">Changed</h3>
 <ul>
 <li>Refactored <code>content/</code> structure to be modular per section.</li>
 <li>Renamed <code>content/thicket/methods.qmd</code> to <code>content/thicket/approach.qmd</code>.</li>

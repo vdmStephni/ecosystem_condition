@@ -8,14 +8,14 @@ Welcome to the Ecosystem Condition website. This resource provides information, 
 
 ### Why ecosystem condition matters
 
-Ecosystem condition describes how an ecosystem’s structure, composition and functioning compare to a reference state, and how pressures are altering that state through time. Land cover maps show where natural vegetation has been lost, but not whether the veld that remains is healthy. Condition information fills that gap: it supports restoration prioritisation, tracking degradation and recovery, and transparent reporting against national and global biodiversity and land degradation targets.
+Ecosystem condition describes how an ecosystem’s structure, composition and functioning compare to a natural reference state, and how pressures are altering that state through time. Land cover maps show where natural vegetation has been lost, but not whether the natural remnants are healthy. Condition information fills that gap: it supports restoration prioritisation, tracking degradation and recovery, and transparent reporting against national and global biodiversity and land degradation targets.
 
 ::: callout-tip
 ## What's new (December 2026)
 
 -   Our **six-step workflow** for assessing ecosystem condition with local expert knowledge and remote sensing has been accepted in *Ecological Applications*. Read the summary and the Arid Thicket results on the [Workflow](content/workflow/index.qmd) page.
--   **Albany Thicket**: final maps and accuracy-adjusted estimates show that only 21% of the mapped thicket is intact and half is severely degraded (manuscript submitted). See [Thicket](content/thicket/index.qmd).
--   **New Savanna page**: the six savanna bioregions, a plan to map each pressure, and a case study in Tzaneen Sour Bushveld. See [Savanna](content/savanna/index.qmd).
+-   **Albany Thicket**: final maps and accuracy-adjusted estimates show that only 21% of the mapped thicket is intact and half is severely degraded. See [Thicket](content/thicket/index.qmd).
+-   **New Savanna page**: the six savanna bioregions, a plan to map each pressure, and a case study planned in Tzaneen Sour Bushveld. See [Savanna](content/savanna/index.qmd).
 :::
 
 ::: grid
@@ -54,7 +54,7 @@ Explore how we approach ecosystem condition assessments in specific biomes or ca
 
 [Nama Karoo](content/nama_karoo/index.qmd) – Natural bare ground in the Nama Karoo complicates degradation detection. Separating drought effects and natural bare ground cover from degradation is essential.
 
-###
+### 
 
 ::: callout-note
 This is a living resource and will be updated as information becomes available. While the content for this website is collated and edited by Stephni van der Merwe, many researchers contributed to content creation and are cited in each page. The views expressed are not necessarily those of the affiliated institutions.

@@ -50,6 +50,12 @@ author:
     orcid: 0000-0003-4743-3172
     affiliations:
       - ref: 5
+  - name:
+      given: Richard
+      family: Lechmere-Oertel
+    orcid: 
+    affiliations:
+      - ref: 6
 affiliations:
   - id: 1 # Use this as the affiliation ref with authors above
     number: 1 # This number is used to associate authors with affiliations
@@ -66,6 +72,9 @@ affiliations:
   - id: 5 # Use this as the affiliation ref with authors above
     number: 5 # This number is used to associate authors with affiliations
     name: Norwegian Institute for Nature Research
+  - id: 6 # Use this as the affiliation ref with authors above
+    number: 6 # This number is used to associate authors with affiliations
+    name: Private Consultant
 bibliography: references.bib
 ---
 
@@ -77,7 +86,7 @@ The results on this page come from a manuscript that has been **submitted for pe
 
 Much of the degradation in Albany Thicket happened before satellite monitoring and modern land cover maps existed. Because land cover maps mainly record conversion to croplands, settlements and other artificial land covers, thicket degraded long ago by browsing still appears as "natural". Land cover data estimated that 91% of the biome remained natural in 2018[@skowno2021]. To close this gap, Thicket experts co-defined intact and degraded states and labelled thousands of points along fence-line contrasts and around livestock watering points. Machine learning models then extended their interpretation across Arid, Valley and Mesic Thicket.
 
-::: {.grid}
+::: grid
 ::: {.g-col-6 .g-col-md-3}
 [21%]{.inline-style-well-protected}\
 of the mapped thicket remains **intact**
@@ -252,29 +261,29 @@ Using the remaining natural extent, three ecosystem types met the D3 threshold f
 ::: {.callout-note collapse="true"}
 ## Table: preliminary D3 categories for all 18 ecosystem types (click to expand)
 
-| Ecosystem type | Code | Remaining natural extent (km²) | Moderate + severe (%) | Severe (%) | Preliminary D3 | D3 range (95% CI) | NBA 2025 status |
-|----------------|------|------:|------:|------:|:-----:|:-----:|:-----:|
-| **Arid Thicket** | | | | | | | |
-| Albany Arid Thicket | AT15 | 14.4 | 22.0 | 2.5 | LC | LC | LC |
-| Escarpment Arid Thicket | AT27 | 1,224.3 | 92.4 | 76.6 | **EN** | VU–EN | LC |
-| Fish Arid Thicket | AT30 | 622.3 | 85.6 | 52.4 | **VU** | LC–VU | LC |
-| Gamka Arid Thicket | AT33 | 488.7 | 81.2 | 60.9 | **VU** | VU | LC |
-| Sundays Arid Thicket | AT49 | 5,474.2 | 93.1 | 74.7 | **EN** | EN | VU (D3) |
-| **Valley Thicket** | | | | | | | |
-| Albany Valley Thicket | AT18 | 1,050.6 | 61.4 | 32.7 | LC | LC | LC |
-| Baviaans Valley Thicket | AT19 | 1,050.1 | 76.3 | 53.7 | **VU** | LC–VU | LC |
-| Buffels Valley Thicket | AT22 | 110.2 | 77.7 | 61.4 | **VU** | LC–EN | CR (B1(i)) |
-| Escarpment Valley Thicket | AT29 | 770.8 | 93.0 | 72.0 | **EN** | VU–EN | LC |
-| Fish Valley Thicket | AT32 | 3,434.2 | 80.2 | 51.2 | **VU** | LC–VU | LC |
-| Gamka Valley Thicket | AT34 | 156.5 | 86.1 | 43.7 | LC | LC–VU | LC |
-| Gouritz Valley Thicket | AT37 | 97.6 | 53.6 | 36.2 | LC | LC | CR (B1(i)) |
-| Sundays Valley Thicket | AT51 | 1,662.8 | 54.2 | 36.2 | LC | LC | LC |
-| **Mesic Thicket** | | | | | | | |
-| Albany Mesic Thicket | AT17 | 575.7 | 33.1 | 12.4 | LC | LC | LC |
-| Buffels Mesic Thicket | AT21 | 320.9 | 27.6 | 13.2 | LC | LC | LC |
-| Escarpment Mesic Thicket | AT28 | 956.5 | 64.2 | 33.1 | LC | LC | LC |
-| Fish Mesic Thicket | AT31 | 231.0 | 46.5 | 24.7 | LC | LC | LC |
-| Sundays Mesic Thicket | AT50 | 498.0 | 39.0 | 17.2 | LC | LC | LC |
+| Ecosystem type            | Code | Remaining natural extent (km²) | Moderate + severe (%) | Severe (%) | Preliminary D3 | D3 range (95% CI) | NBA 2025 status |
+|---------|---------|--------:|--------:|--------:|:-------:|:-------:|:-------:|
+| **Arid Thicket**          |      |                                |                       |            |                |                   |                 |
+| Albany Arid Thicket       | AT15 |                           14.4 |                  22.0 |        2.5 |       LC       |        LC         |       LC        |
+| Escarpment Arid Thicket   | AT27 |                        1,224.3 |                  92.4 |       76.6 |     **EN**     |       VU–EN       |       LC        |
+| Fish Arid Thicket         | AT30 |                          622.3 |                  85.6 |       52.4 |     **VU**     |       LC–VU       |       LC        |
+| Gamka Arid Thicket        | AT33 |                          488.7 |                  81.2 |       60.9 |     **VU**     |        VU         |       LC        |
+| Sundays Arid Thicket      | AT49 |                        5,474.2 |                  93.1 |       74.7 |     **EN**     |        EN         |     VU (D3)     |
+| **Valley Thicket**        |      |                                |                       |            |                |                   |                 |
+| Albany Valley Thicket     | AT18 |                        1,050.6 |                  61.4 |       32.7 |       LC       |        LC         |       LC        |
+| Baviaans Valley Thicket   | AT19 |                        1,050.1 |                  76.3 |       53.7 |     **VU**     |       LC–VU       |       LC        |
+| Buffels Valley Thicket    | AT22 |                          110.2 |                  77.7 |       61.4 |     **VU**     |       LC–EN       |   CR (B1(i))    |
+| Escarpment Valley Thicket | AT29 |                          770.8 |                  93.0 |       72.0 |     **EN**     |       VU–EN       |       LC        |
+| Fish Valley Thicket       | AT32 |                        3,434.2 |                  80.2 |       51.2 |     **VU**     |       LC–VU       |       LC        |
+| Gamka Valley Thicket      | AT34 |                          156.5 |                  86.1 |       43.7 |       LC       |       LC–VU       |       LC        |
+| Gouritz Valley Thicket    | AT37 |                           97.6 |                  53.6 |       36.2 |       LC       |        LC         |   CR (B1(i))    |
+| Sundays Valley Thicket    | AT51 |                        1,662.8 |                  54.2 |       36.2 |       LC       |        LC         |       LC        |
+| **Mesic Thicket**         |      |                                |                       |            |                |                   |                 |
+| Albany Mesic Thicket      | AT17 |                          575.7 |                  33.1 |       12.4 |       LC       |        LC         |       LC        |
+| Buffels Mesic Thicket     | AT21 |                          320.9 |                  27.6 |       13.2 |       LC       |        LC         |       LC        |
+| Escarpment Mesic Thicket  | AT28 |                          956.5 |                  64.2 |       33.1 |       LC       |        LC         |       LC        |
+| Fish Mesic Thicket        | AT31 |                          231.0 |                  46.5 |       24.7 |       LC       |        LC         |       LC        |
+| Sundays Mesic Thicket     | AT50 |                          498.0 |                  39.0 |       17.2 |       LC       |        LC         |       LC        |
 
 Extents are percentages of the remaining natural extent (converted land excluded). With relative severities of 60% (moderate) and 90% (severe), D3 Vulnerable is triggered where ≥50% of the natural extent is severely degraded or ≥90% is moderately or severely degraded, Endangered where ≥70% is severely degraded, and Critically Endangered where ≥90% is severely degraded. Only Criterion D3 was evaluated; overall status is the highest category under any criterion. LC, Least Concern; VU, Vulnerable; EN, Endangered; CR, Critically Endangered.
 :::

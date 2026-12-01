@@ -4,8 +4,6 @@ bibliography: references.bib
 ---
 
 ::: {.callout-note appearance="simple"}
-## Now accepted in *Ecological Applications*
-
 The workflow on this page has been peer reviewed and accepted for publication (currently in production):
 
 van der Merwe, S., Visser, V., Seymour, C.L., Hoffman, M.T., Moncrieff, G.R., Slingsby, J.A., Steytler, J., Potts, A.J., Powell, M., Palmer, A.R. & Skowno, A.L. (2026). Ecosystem condition assessments: A context-specific workflow to integrate local expert knowledge and remote sensing. *Ecological Applications* (in press)[@vandermerwe2026workflow].
@@ -13,19 +11,19 @@ van der Merwe, S., Visser, V., Seymour, C.L., Hoffman, M.T., Moncrieff, G.R., Sl
 The data and code are openly available on [Zenodo](https://doi.org/10.5281/zenodo.23940580)[@vandermerwe2026zenodo]. An earlier version is available as a [preprint](https://ecoevorxiv.org/repository/view/12666/); we will link to the published article once it is online.
 :::
 
-## In a nutshell
+## Summary
 
-Despite decades of conservation science, a deceptively simple question remains hard to answer: *how do we know whether an ecosystem is in good or poor condition?* Our answer is a six-step recipe. It does not prescribe one indicator or one satellite product for every ecosystem. Instead, it standardises **the decisions** that every assessment has to make: who the experts are, which pressures matter, what the ecosystem looks like when it is healthy, what changes when it degrades, how that change can be seen from space, and how the final map is checked. Local experts guide every step.
+Despite decades of conservation science, a deceptively simple question remains hard to answer: *how do we know whether an ecosystem is in good or poor condition?* Our answer is a six-step workflow. It does not prescribe one indicator or one satellite product for every ecosystem. Instead, it standardises **the decisions** that every assessment has to make: who the experts are, which pressures matter, what the ecosystem looks like when it is "healthy", what changes when it degrades, how that change can be seen from space, and how the final map is validated. Local experts guide every step.
 
 ::: callout-tip
-## Why does this matter for citizen scientists and land managers?
+## Why does this matter?
 
-National land cover maps show where natural vegetation has been ploughed, built on or planted with trees. They do not show whether the "natural" veld that remains is healthy or degraded. In South Africa, about 78% of the country is still mapped as "natural", but much of it has been degraded by pressures such as overgrazing, bush encroachment, invasive plants or altered fire. This workflow is designed to find that hidden degradation.
+National land cover maps show where natural vegetation has been ploughed, built on or planted with trees. They do not show whether the "natural" remnants that remain are healthy or degraded yet. In South Africa, about 78% of the country is still mapped as "natural", but much of it has been degraded by pressures such as overgrazing, bush encroachment, invasive plants or altered fire. This workflow is designed to map the more sublte forms of degradation.
 :::
 
 ## General approach
 
-This workflow was developed for the [SBAPP](https://science.uct.ac.za/seec/sbapp-ecological-condition) project to assess ecosystem condition consistently across very different biomes, while still allowing indicators and remote sensing (RS) metrics to differ between ecosystems so that they make ecological sense. It is designed to support ecosystem risk assessment (e.g. the Red List of Ecosystems criteria for environmental degradation and disruption of biotic processes), ecosystem accounting (repeated measures relative to a reference condition), and protected area and restoration prioritisation.
+This workflow was developed for the [SBAPP](https://science.uct.ac.za/seec/sbapp-ecological-condition) project to assess ecosystem condition consistently across different biomes, while still allowing indicators and remote sensing (RS) metrics to differ between ecosystems so that they make ecological sense. It is designed to support ecosystem risk assessment (e.g. the Red List of Ecosystems criteria for environmental degradation and disruption of biotic processes), ecosystem accounting (repeated measures relative to a reference condition), and protected area and restoration prioritisation.
 
 A growing range of models and tools for estimating ecosystem condition from satellite data has emerged over the past decade. Although most biophysical products were not designed specifically for condition assessment, many can be used directly or adapted. Because the field is broad and methods vary, there is no single, widely accepted guide on which tools to use. Synthesising guidance from applied use cases, such as [ecosystem accounting](https://seea.un.org/ecosystem-accounting)[@edens2022] and the [Red List of Ecosystems](https://iucnrle.org/)[@iucn2024], helps clarify what a robust condition assessment needs[@nicholsonthomas2025].
 
@@ -124,9 +122,9 @@ Thresholds between classes should be ecologically meaningful and informed by pub
 
 Arid Thicket was chosen as the proof of concept because its main degradation pathway is well documented and visible from space: chronic browsing by goats removes palatable succulents, opens the canopy and exposes bare soil, turning near-impenetrable thicket into an open "pseudo-savanna". Unlike strongly seasonal grassy ecosystems, Arid Thicket stays evergreen and does not burn naturally, so seasonal greening and browning are less likely to be mistaken for degradation.
 
-::: {.grid}
+::: grid
 ::: {.g-col-12 .g-col-md-6}
-**What we found**
+**Results**
 
 -   The natural reference centroid was **stable**: resampling the reference sites changed it very little (bootstrap uncertainty was low across most of the area).
 -   Among reference sites, distance was **unrelated to rainfall or temperature**, so the metric was not simply tracking climate.
