@@ -212,14 +212,14 @@ The workflow treats **each pressure–response pathway as a separate layer of ev
 
 ::: grid
 ::: {.g-col-12 .g-col-md-5}
-![Figure 5. Tzaneen Sour Bushveld (dark green) in Limpopo, from the National Vegetation Map 2024. Town locations are approximate.](imgs/tzaneen_sour_bushveld_map.png)
+![Figure 5. Tzaneen Sour Bushveld in Limpopo, from the National Vegetation Map 2024. Town locations are approximate.](imgs/tzaneen_sour_bushveld_map.png)
 :::
 
 ::: {.g-col-12 .g-col-md-7}
 **What is it?** A deciduous, tall, open bushveld with a well-developed, tall grass layer, on the footslopes and hills of the north-eastern escarpment in Limpopo. It stretches from the Soutpansberg, via Tzaneen, to the Abel Erasmus Pass, at about 600–1,000 m above sea level[@rutherford2006].
 
 |                       |                                                                                                                                                                                                                                                      |
-|-----------------------|-------------------------------------------------|
+|-----------------------|------------------------------------------------|
 | **Area**              | About 3,400 km²                                                                                                                                                                                                                                      |
 | **Climate**           | Summer rain, about 550–1,000 mm per year (mean 781 mm); frost rare                                                                                                                                                                                   |
 | **Geology and soils** | Potassium-poor gneiss and granite; shallow to deep, sandy or gravelly soils                                                                                                                                                                          |
@@ -242,7 +242,7 @@ The workflow treats **each pressure–response pathway as a separate layer of ev
 **Applying the six-step workflow**
 
 | Step                        | Plan for Tzaneen Sour Bushveld                                                                                                                                                                                               |
-|---------------------|---------------------------------------------------|
+|----------------------|--------------------------------------------------|
 | 1\. Units and experts       | Tzaneen Sour Bushveld as the assessment unit, compared with the similar Legogote Sour Bushveld; Lowveld savanna, fire and invasion ecologists, provincial conservation scientists and land managers                          |
 | 2\. Key pressures           | Screen all pressures with experts; likely priorities are invasive alien plants, altered fire regimes and bush encroachment                                                                                                   |
 | 3\. Natural reference state | Tall, open bushveld with a continuous tall grass layer that burns regularly; reference sites in Lekgalameetse Nature Reserve and well-managed private land, described over several years to include burnt and unburnt states |
